@@ -1,0 +1,28 @@
+# Establecer LF por defecto para todos los archivos de texto detectados automáticamente
+* text=auto eol=lf
+
+# Forzar LF explícitamente en los archivos críticos de GameMaker y código
+*.gml text eol=lf
+*.yy text eol=lf
+*.yyp text eol=lf
+*.json text eol=lf
+*.txt text eol=lf
+*.md text eol=lf
+*.sh text eol=lf
+
+# Si tenéis scripts específicos de Windows (batch/powershell), mantener CRLF
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+
+# Marcar los assets binarios para que Git NUNCA intente tocar su contenido
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ogg binary
+*.wav binary
+*.mp3 binary
+*.ttf binary
+*.otf binary
+*.dll binary
+*.so binary
+*.exe binary
