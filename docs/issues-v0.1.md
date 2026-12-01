@@ -1,58 +1,74 @@
 # Issues del milestone «v0.1 · demo 14 dic»
+Actualizado el 01/12/2026. Sustituye el reparto del 30/11, que suponía una sola sala.
 
-Crear en GitHub: Issues → Milestones → New milestone «v0.1 · demo 14 dic», fecha 13/12/2026. Después, una issue por bloque con el milestone, quien la lleva y quien la revisa (siempre personas distintas). Las tres primeras ya están escritas en docs/issues-sprint-1.md: reutilizadlas y añadid el milestone.
+En GitHub: Issues → Milestones → New milestone «v0.1 · demo 14 dic», fecha 13/12/2026. Una issue por fila, con milestone, quien la lleva y quien la revisa (siempre personas distintas). **Cada persona necesita al menos un PR suyo fusionado en main antes del 13.** Las issues del sprint 1 (docs/issues-sprint-1.md) suponían una sola sala y otro reparto: quedan sustituidas por estas.
 
-Reparto propuesto (cambiadlo si no encaja; **cada persona debe tener al menos una issue y un PR fusionado**):
+Cadena de revisión, para que nadie se revise a sí mismo: a Al Hayy lo revisa Hugo, a Hugo lo revisa Borja, a Borja lo revisa Salva y a Salva lo revisa Al Hayy.
 
 | # | Issue | Lleva | Revisa |
 |---|---|---|---|
-| 0 | Esqueleto que anda | [lead técnico] | [otra persona] |
-| 1 | Paso 2 · Explorar y examinar pistas | Hugo | Borja |
-| 2 | Paso 3 · Viajar al pasado | Iván | Hugo |
-| 3 | Paso 4 · Puzle con pistas del presente y del pasado | Salva | Al Hayy |
-| 4 | Guardado del diario | [ ] | [ ] |
-| 5 | Publicar la 0.1 y README de arranque | [ ] | [ ] |
-| 6 | Prueba con alguien de fuera y registro | [Salva] | [ ] |
-| 7 | docs/demo.md al día y ensayo | [todo el equipo] | — |
+| 1 | Sala Biblioteca: base jugable (en main; PR #8 y #9) | Al Hayy | Hugo |
+| 2 | Subir la sala principal | Hugo | Borja |
+| 3 | Subir la sala Cocina | Borja | Salva |
+| 4 | Subir la sala Despacho | Salva | Al Hayy |
+| 5 | Proyecto común `Juego/` con objetos compartidos | Al Hayy | Hugo |
+| 6 | Unir las 4 salas en el proyecto común | Al Hayy + cada responsable | Borja |
+| 7 | Prototipo de cambio fantasma/vivo en una sala | Hugo | Al Hayy |
+| 8 | Diario de pistas y guardado `partida.ini` | Al Hayy | Borja |
+| 9 | Sprites definitivos integrados en las salas | Iván | cada responsable de sala |
+| 10 | Prueba con alguien de fuera y registro | Salva | Borja |
+| 11 | docs/demo.md al día y ensayo | todo el equipo | — |
+
+[Confirmad que Hugo, Borja y Salva llevan principal, cocina y despacho respectivamente (docs/equipo.md).]
 
 ---
 
-## Issue 0 · Esqueleto que anda
-Como **equipo**, queremos **el recorrido entero funcionando, aunque sea feo**, para **tener siempre una demo y mejorarla sin romperla**.
+## Issue 1 · Sala Biblioteca: base jugable
+Hecho cuando:
+- [x] La sala abre y el personaje de prueba se mueve y choca con el entorno.
+- [ ] `Estatua` y `obj_puerta` están colocados en la sala y se pueden usar.
+- [ ] Revisada por otra persona con comentarios en el PR.
+
+## Issues 2, 3 y 4 · Subir cada sala
+Como **equipo**, queremos **el proyecto de cada sala en el repositorio** para **poder unirlas y que cualquiera las abra**.
 
 Hecho cuando:
-- [ ] El proyecto de GameMaker (`.yyp`) está en main, en una carpeta propia del repo.
-- [ ] Hay una sala con el fantasma y un paso por cada punto del recorrido de docs/demo.md, sin estilos.
-- [ ] Cualquiera del equipo lo abre y juega siguiendo el README.
+- [ ] El proyecto de GameMaker (`.yyp` y carpetas) está en la carpeta de su responsable.
+- [ ] Se abre con la versión de GameMaker del equipo y arranca con F5.
+- [ ] El personaje se mueve, choca con el entorno y hay al menos una interacción con E.
 - [ ] Entra por un PR revisado por otra persona.
 
-## Issue 4 · Guardado del diario
-Como **jugador**, quiero **que mis pistas sigan ahí al reabrir el juego** para **no repetir la investigación**.
-
+## Issue 5 · Proyecto común
 Hecho cuando:
-- [ ] Al conseguir una pista se guarda en un fichero local.
-- [ ] Al reabrir el juego, el diario muestra las mismas pistas, sin duplicados.
+- [ ] `Juego/` contiene `obj_jugador`, `obj_solido`, `obj_interactuable`, `obj_dialogo`, `obj_puerta_sala` y `obj_control`, con los nombres de docs/convenciones.md.
+- [ ] La biblioteca funciona dentro de él.
+- [ ] docs/arquitectura.md (parte 2) describe lo que hay.
+
+## Issue 6 · Unir las salas
+Hecho cuando:
+- [ ] Desde la sala principal se llega por puertas a las otras tres y se puede volver.
+- [ ] Cada sala funciona igual que en su proyecto original.
+- [ ] Ningún nombre propio de una sala choca con otro (prefijos).
+
+## Issue 7 · Prototipo de cambio fantasma/vivo
+Hecho cuando:
+- [ ] Una tecla cambia `global.forma` en una sala.
+- [ ] Cambian el sprite del personaje y los objetos activos (algo visible solo en un estado).
+- [ ] Si no llega el 10/12, se anota en docs/decisiones.md y la demo lo dice.
+
+## Issue 8 · Diario de pistas y guardado
+Hecho cuando:
+- [ ] Examinar un objeto añade su pista a `global.pistas`, sin duplicados.
+- [ ] Al cerrar y reabrir el juego, las pistas siguen ahí.
 - [ ] Si el fichero no existe o está dañado, el juego arranca con el diario vacío.
-- [ ] Entra por un PR revisado por otra persona.
 
-## Issue 5 · Publicar la 0.1 y README de arranque
-Como **persona de fuera del equipo**, quiero **poder abrir el juego sin ayuda** para **probarlo yo sola**.
-
+## Issue 10 · Prueba con alguien de fuera
 Hecho cuando:
-- [ ] Hay un enlace de descarga o una URL pública con la versión de main.
-- [ ] El README explica en pocos pasos cómo arrancarlo (desde cero, en un ordenador limpio).
-- [ ] La versión publicada es la misma que se enseña en la demo.
+- [ ] Al menos una persona de fuera del curso ha jugado la 0.1 sin ayuda.
+- [ ] Queda en docs/entrevistas/ qué hizo, dónde se atascó y qué dijo (plantilla: docs/entrevistas/prueba-0.1-plantilla.md).
+- [ ] La ficha (README) recoge qué cambia por lo aprendido.
 
-## Issue 6 · Prueba con alguien de fuera y registro
-Como **producto**, quiero **ver a alguien de fuera del curso jugar la 0.1** para **saber dónde se atasca**.
-
-Hecho cuando:
-- [ ] Al menos una persona de fuera del curso ha completado el recorrido sin que nadie le diga dónde pulsar.
-- [ ] Queda en docs/entrevistas/ qué hizo, dónde se atascó y qué dijo (plantilla en docs/entrevistas/prueba-0.1-plantilla.md).
-- [ ] El README (ficha v2) recoge qué cambia por lo aprendido, también en el modelo de ingresos.
-
-## Issue 7 · docs/demo.md al día y ensayo
+## Issue 11 · docs/demo.md al día y ensayo
 Hecho cuando:
 - [ ] La tabla «hecho / simulado / pendiente» coincide con lo que se ve en main.
-- [ ] Cada recorte tiene su decisión con fecha y motivo en docs/decisiones.md.
-- [ ] Se ha ensayado la demo con cronómetro (5 minutos) y habla más de una persona.
+- [ ] Se ha ensayado con cronómetro (5 minutos) y habla más de una persona.

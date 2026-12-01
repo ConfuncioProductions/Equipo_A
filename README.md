@@ -1,20 +1,32 @@
-# Equipo A — ficha v1
+# Equipo A — ficha v1 (actualizada el 1 dic 2026)
 
-> Un juego 2D pixel art de investigación, puzles y suspense para PC, hecho en GameMaker: eres un fantasma que no sabe por qué murió y puede viajar al pasado, cuando aún estaba vivo, para descubrirlo. Estado: 3 nov 2026, arrancando.
+> Un juego 2D pixel art de investigación, puzles y suspense para PC, hecho en GameMaker: eres un fantasma que no sabe por qué murió y puede viajar al pasado, cuando aún estaba vivo, para descubrirlo. Estado: versión 0.1 en construcción (cuatro salas en proyectos separados, todavía sin unir).
 
-**Equipo:** Salva Llácer Ivars (producto) · Iván Gómez Navarro (diseño y pixel art) · Borja Albert Bataller (calidad) · Hugo Signes Sisternes (sistemas de juego) · Al Hayy Castellá García (lead técnico). Detalle en docs/equipo.md.
+**Equipo:** Salva Llácer Ivars (producto) · Iván Gómez Navarro (pixel art) · Borja Albert Bataller (calidad) · Hugo Signes Sisternes (sistemas de juego) · Al Hayy Castellá García (lead técnico). Detalle y reparto de salas en docs/equipo.md.
+
+## Cómo arrancar la versión 0.1
+Hoy hay un proyecto de GameMaker por sala, cada uno en la carpeta de su responsable. Todavía no existe el juego unido.
+
+1. Instala GameMaker (el proyecto de la biblioteca se creó con la versión **2026.0.0.16**; la gratuita basta para probar).
+2. Clona el repositorio.
+3. Abre el proyecto de la sala que quieras probar y pulsa Ejecutar (F5):
+   - Biblioteca: `Al_Hayy/Biblioteca_AH/Biblioteca_AH.yyp`
+   - Cocina, despacho y sala principal: pendientes de subir (ver tabla de docs/demo.md).
+4. Controles (sala Biblioteca): flechas para mover; E para interactuar; Enter, espacio o E para cerrar un diálogo.
+
+No necesita claves ni servidor (ver .env.example). Cómo y cuándo se unirán las salas: docs/arquitectura.md y docs/convenciones.md.
 
 ## El problema
 
 Un jugador aficionado a los juegos indie de misterio y puzles se queda con ganas de investigaciones donde descubrir la verdad dependa de **cuándo** mira y no solo de **dónde** mira. Cuando termina los pocos juegos del género que conoce, le cuesta encontrar uno con una mecánica de tiempo propia, estética pixel art y una historia que le haga sentir curiosidad y tensión.
 
-Comprobado con entrevistas: docs/entrevistas/ (el número real se actualiza en cuanto se suban; objetivo: 3 a jugadores del género antes del cierre del sprint 1).
+Comprobado con entrevistas: **todavía no hay entrevistas a jugadores**. El fichero docs/entrevistas/entrevista.md es una entrevista al propio equipo sobre el proyecto. Objetivo: al menos 1 persona de fuera del curso probando la 0.1 antes del 13 de diciembre, con su registro en docs/entrevistas/.
 
 ## Para quién
 
 - **Quién lo usa:** jugadores de PC aficionados a los juegos indie de puzles, misterio y suspense con estética pixel art.
 - **Quién paga:** el mismo jugador, comprando el juego una sola vez en Steam.
-- **El primer cliente:** jugadores de nuestro entorno (compañeros del ciclo y de clase que juegan a indies de misterio) y comunidades de itch.io y Discord de juegos de puzles y misterio, donde enseñaremos la demo del sprint 1.
+- **El primer cliente:** jugadores de nuestro entorno (compañeros del ciclo y de clase que juegan a indies de misterio) y comunidades de itch.io y Discord de juegos de puzles y misterio, donde enseñaremos la demo.
 
 ## Cómo lo resuelve hoy
 
@@ -28,15 +40,17 @@ Ninguno combina las tres cosas a la vez: **protagonista fantasma + pixel art + a
 
 ## Nuestra solución
 
-Un juego para PC, hecho en GameMaker, en el que el jugador encarna a un fantasma que investiga su propia muerte: examina pistas en el presente y viaja al pasado, cuando estaba vivo, para ver qué ocurrió y resolver los puzles que lo conectan todo.
+Un juego para PC, hecho en GameMaker, ambientado en una antigua casa familiar. El jugador encarna a un fantasma que investiga su propia muerte: examina pistas, y en forma de fantasma o de vivo (en el pasado) interactúa con distintos elementos para resolver los puzles que lo conectan todo. La casa tiene **4 salas**: principal, cocina, biblioteca y despacho.
 
 ## El MVP (3 funciones como máximo)
 
-1. **Explorar y examinar pistas como fantasma:** moverse por una escena 2D y examinar objetos que se guardan en un diario de pistas.
-2. **Viajar al pasado:** desde un punto de la escena, cambiar al mismo lugar «en vida» y ver cosas que en el presente no están.
-3. **Un puzle de investigación completo:** combinar pistas del presente y del pasado para desbloquear un avance de la historia (un nivel jugable de principio a fin).
+1. **Explorar y examinar pistas como fantasma:** moverse por las salas 2D, chocar con el entorno y examinar objetos (más adelante, guardarlos en un diario de pistas).
+2. **Cambiar entre fantasma y vivo (viaje al pasado):** cambiar de estado para ver y hacer cosas que en el otro estado no se pueden.
+3. **Un puzle de investigación completo:** combinar pistas para desbloquear un avance de la historia.
 
-**Lo que NO hacemos todavía:** más de un escenario, varios finales, banda sonora completa, traducción a otros idiomas, mando/gamepad, logros de Steam y publicación en Steam (eso va después del sprint 1).
+Qué está hecho de cada una, hoy, en docs/demo.md.
+
+**Lo que NO hacemos todavía:** varios finales, banda sonora completa, traducción a otros idiomas, mando/gamepad, logros de Steam y publicación en Steam.
 
 ## Modelo de ingresos
 
@@ -49,11 +63,11 @@ Un juego para PC, hecho en GameMaker, en el que el jugador encarna a un fantasma
 
 ## Qué ha cambiado desde la v0
 
-- Recortamos el alcance a **un solo escenario y un solo nivel completo**, en lugar de varios, para que la mecánica de viajar al pasado esté bien hecha antes de ampliar.
-- Pasamos de varios finales a **un único final** para el MVP: los finales alternativos quedan para una v2.
+- Recortamos el alcance a **un solo nivel completo** (la casa, con 4 salas) y **un único final**; los finales alternativos quedan para una v2.
 - Hemos afinado las cuentas: la v0 solo contaba los 100 € de Steam y ahora incluimos la licencia comercial de GameMaker, lo que sube el punto de equilibrio de 15 a 29 copias.
+- Del plan de cinco estancias que se contó en la entrevista pasamos a **4 salas** (principal, cocina, biblioteca y despacho). Decisión 005 en docs/decisiones.md.
 - Las entrevistas con jugadores validarán el precio y la mecánica; lo que digan se anotará aquí en la v2.
 
 ## El mayor riesgo
 
-Que la mecánica de **viajar al pasado** sea demasiado compleja de construir en GameMaker por cinco personas con poco tiempo, y que el juego quede sin su rasgo diferencial. Lo comprobaremos construyendo antes del **17 de noviembre** un prototipo de una sala con dos estados (presente y pasado); si no funciona, simplificamos la mecánica y lo apuntamos en docs/decisiones.md.
+Que la mecánica de **cambiar entre fantasma y vivo** sea demasiado compleja de construir en GameMaker por cinco personas con poco tiempo, y que el juego quede sin su rasgo diferencial. En el sprint 1 se planteó un prototipo de una sala con dos estados antes del 17 de noviembre; **no se llegó**: cada sala se desarrolló por separado y a día 1 de diciembre no hay mecánica definitiva de cambio de estado. Plan: prototipo mínimo en una sola sala (dos estados que cambian sprites y objetos activos) antes del 10 de diciembre; si no funciona, el recorrido de la demo se queda en exploración e interacción y se dice en voz alta (docs/decisiones.md, decisión 007).

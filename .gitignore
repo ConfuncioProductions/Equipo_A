@@ -10,5 +10,13 @@ Thumbs.db
 /output/
 /build/
 
-# Revisad esto contra la plantilla de GameMaker de github/gitignore
-# cuando suba el proyecto, para no ignorar nada que haga falta.
+# GameMaker: copias de seguridad y compilaciones locales
+*.old.yy
+*.old.png
+**/output/
+**/.vs/
+*.yyz
+*.gmez
+
+# Ficheros de guardado de prueba
+partida.ini
