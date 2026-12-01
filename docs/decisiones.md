@@ -16,3 +16,10 @@ Una decisión por bloque, con fecha. No se borran: si cambiamos de idea, se aña
 ## 003 · Presupuesto y licencia (03/11/2026)
 - Decisión: la tarifa de Steam (100 $) sale del presupuesto del equipo (100 €); la licencia comercial de GameMaker Pro (≈ 100 $, a confirmar) se cubre con 20 € por integrante antes de publicar.
 - Por qué: hasta publicar basta la versión gratuita (uso no comercial), así que el gasto se retrasa hasta tener un juego que merezca la pena.
+
+## 004 · Lo que entra en la 0.1 (30/11/2026)
+- Entra: 4 salas con funciones básicas de movimiento del sujeto de prueba, interacción con objetos, físicas básicas y restricciones con el entorno. (recorrido de docs/demo.md, pasos 1-5).
+- Se simula: arte provisional en algunas salas por no contar con los sprites definitivos.
+- Se queda fuera: el resto de estancias (en la entrevista se habla de cinco; la 0.1 es una), varios finales y banda sonora.
+- Lo revisamos el jueves 3 de diciembre: lo que no esté en marcha, se recorta.
+- Las salas se mantienen en proyectos separados. Todavía no se aunan en el proyecto final. 

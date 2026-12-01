@@ -1,0 +1,14 @@
+# Secretos
+.env
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Registros y compilaciones
+*.log
+/output/
+/build/
+
+# Revisad esto contra la plantilla de GameMaker de github/gitignore
+# cuando suba el proyecto, para no ignorar nada que haga falta.
