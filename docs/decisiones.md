@@ -25,18 +25,14 @@ Una decisión por bloque, con fecha. No se borran: si cambiamos de idea, se aña
 - Lo revisamos el jueves 3 de diciembre: lo que no esté en marcha, se recorta.
 - Nota del 01/12: la versión inicial de esta decisión decía «la 0.1 es una sala»; era un error y se corrigió. El alcance detallado está en la 005.
 
-## 005 · Alcance real de la 0.1: 4 salas (01/12/2026)
-- Decisión: la casa tiene 4 salas (principal, cocina, biblioteca y despacho), cada una desarrollada por una persona en su propio proyecto de GameMaker. Iván hace solo el pixel art. Pasamos de las cinco estancias de la entrevista (salón, cocina, sala de juegos, biblioteca y oficina) a cuatro.
-- Entra en la 0.1: movimiento básico del personaje de prueba, colisiones con el entorno (colliders), interacciones básicas con objetos y gráficos provisionales.
+## 005 · Alcance de la 0.1: lo que ya funciona (01/12/2026)
+- Decisión: lo prometido en la 0.1 es lo que hay funcionando hoy: personaje de prueba con movimiento básico, restricciones de movimiento con colliders y gráficos provisionales. Es el máximo que se esperaba en este sprint. Lo que no está colocado en la sala no se considera implementado.
+- La casa tiene 4 salas (principal, cocina, biblioteca y despacho), cada una desarrollada por una persona en su propio proyecto de GameMaker. Iván hace solo el pixel art. Pasamos de las cinco estancias de la entrevista a cuatro.
+- Extras sin compromiso ni fecha: interacciones con objetos (estatua, diálogo, puerta con código; existen como objetos pero no están colocados en la sala), cambio fantasma/vivo, puzles de la historia, diario de pistas, guardado y unir las salas en un proyecto común. Cada miembro los prueba a su manera y no hay consenso; se incluirán ahora, más adelante o nunca.
 - Se simula: el personaje (uno de prueba en cada sala) y los gráficos que aún no están listos.
-- Se queda fuera de la 0.1 si no llega: mecánica definitiva de cambio fantasma/vivo, puzle completo de la historia, final, sala de juegos, banda sonora.
-- Por qué: es lo que hay construido y lo que se puede unir y enseñar en dos semanas; las cinco estancias exigían más arte y más código del que cabe.
+- Por qué: prometer solo lo que existe evita enseñar el 14 algo que no funciona. Esto sustituye a la 004.
 
-## 006 · Cómo se unen las salas (01/12/2026)
-- Decisión: el lead técnico crea un proyecto común en `Juego/` con los objetos compartidos (jugador, sólidos, diálogo, puertas, estado y guardado). Cada persona exporta su sala como paquete local de GameMaker y el lead la importa, o la adapta ella misma siguiendo docs/convenciones.md.
-- Por qué: cada miembro ha usado sus propios nombres y su propio código de movimiento; unir sin reglas obliga a deshacer choques de nombres en los .yyp. Quien adapta su sala ya sabe cómo funciona.
-- Mientras tanto, cada sala sigue en su carpeta. Fecha objetivo: proyecto común creado y con la biblioteca dentro el jueves 3/12; el resto de salas, en cuanto se suban y antes del sábado 12/12.
-
-## 007 · Cambio fantasma/vivo y plan si no llega (01/12/2026)
-- Decisión: prototipo mínimo en una sola sala (una variable de estado que cambia sprites y objetos activos) antes del 10/12.
-- Si no llega: la demo del 14 muestra exploración e interacción, y se dice en voz alta que el cambio de estado y el puzle de la historia están pendientes. El prototipo del 17 de noviembre que se prometió en el README no se hizo.
+## 006 · Salas en proyectos separados (01/12/2026)
+- Decisión: de momento cada sala sigue en el proyecto de su responsable, con su propio código y sus propios nombres. No se normaliza ni se une nada como compromiso del sprint.
+- Por qué: no hay consenso sobre cómo unificar el movimiento, los nombres y las interacciones, y hacerlo a la fuerza antes de la demo arriesga lo que ya funciona.
+- Si se decide unirlas, la propuesta de reglas está en docs/convenciones.md y se anotará aquí como una decisión nueva.

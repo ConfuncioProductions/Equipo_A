@@ -1,7 +1,7 @@
 # Arquitectura — Equipo A
 Actualizado el 01/12/2026
 
-Juego de PC en GameMaker (GML). No hay servidor ni base de datos. Este documento tiene **dos partes**: lo que hay hoy en el repositorio (comprobado) y lo que será el proyecto unido (propuesta, aún no existe).
+Juego de PC en GameMaker (GML). No hay servidor ni base de datos. Este documento describe lo que hay hoy en el repositorio (comprobado) y, aparte, ideas de futuro sin compromiso.
 
 ## 1. Hoy: un proyecto por sala
 Cada sala la desarrolla una persona en su carpeta, con sus propios nombres y su propio código. No hay normalización todavía.
@@ -21,16 +21,10 @@ Cada sala la desarrolla una persona en su carpeta, con sus propios nombres y su 
 - **Diálogo:** `obj_dialogo`: caja en pantalla con fuente `FontEspMiau`; se cierra con Enter, espacio o E.
 - **Puerta con código:** `obj_puerta`: cerca y con E pide un código con `get_string_async`; con `1234` se destruye, con otro código muestra un diálogo.
 - **Creados sin código:** `Estanteria`, `Lampara`.
-- **Nota:** en la sala `Biblioteca`, tal como está subida, solo hay colocadas instancias de `Tester`, `Mesa_O`, `Planta_O` y `obj_colision`. `Estatua`, `obj_puerta`, `Estanteria` y `Lampara` existen como objetos pero no están puestos en la sala.
+- **Implementado en la sala:** solo lo que está colocado en ella: `Tester`, `Mesa_O`, `Planta_O` y `obj_colision` (movimiento y colliders). `Estatua`, `obj_puerta`, `obj_dialogo`, `Estanteria` y `Lampara` existen como objetos en el proyecto pero no están puestos en la sala, así que se consideran extras, no implementados.
 - **Datos:** nada se guarda en disco.
 
-## 2. Propuesta: proyecto común (por crear)
-Pendiente de crear por el lead técnico en `Juego/`, con las reglas de docs/convenciones.md (decisión 006).
+## 2. Futuro (extra, sin compromiso ni fecha)
+Si el equipo decide unir las salas, la idea de partida está en docs/convenciones.md: un proyecto común con jugador, sólidos, diálogo y puertas compartidos, y prefijos por sala para evitar choques de nombres. No forma parte de la 0.1 ni hay consenso todavía (decisión 006). Cambio fantasma/vivo, puzles y guardado entran en la misma categoría de extras.
 
-- **Salas:** `rm_principal`, `rm_cocina`, `rm_biblioteca`, `rm_despacho`, conectadas por `obj_puerta_sala`.
-- **Objetos compartidos:** `obj_jugador`, `obj_solido` (padre de todo lo que bloquea), `obj_interactuable` (padre de lo que se examina con E), `obj_dialogo`, `obj_control`.
-- **Estado global:** `global.forma` (`"fantasma"` o `"vivo"`; sin efecto hasta que exista la mecánica), `global.pistas` (lista de pistas conseguidas).
-- **Guardado:** fichero local `partida.ini` (`ini_open`); se escribe al conseguir una pista y se lee al arrancar.
-- **Unión de las salas:** cada persona exporta su sala como paquete local de GameMaker y se importa en `Juego/`, o la adapta ella misma. Para evitar choques de nombres, todo lo propio de una sala lleva su prefijo (`bib_`, `coc_`, `des_`, `pri_`).
-
-Cuando exista `Juego/`, este documento se vuelve a revisar para que describa solo lo que hay.
+Este documento describe solo lo que hay en el repositorio; la parte 2 se reescribirá si algo de esto se llega a construir.
