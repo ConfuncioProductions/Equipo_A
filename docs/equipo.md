@@ -14,9 +14,9 @@
 | Sala | Responsable | Carpeta |
 |---|---|---|
 | Biblioteca | Al Hayy | `Al_Hayy/Biblioteca_AH/` |
-| Cocina | Borja | `Borja/` |
-| Despacho | Salva | `Salva/` |
-| Sala principal | Hugo | `Hugo/` |
+| Cocina | Borja [confirmar] | `Borja/` |
+| Despacho | Salva [confirmar] | `Salva/` |
+| Sala principal | Hugo [confirmar] | `Hugo/` |
 
 Cada responsable programa su sala en su propio proyecto de GameMaker. Cuando estén listas, el lead técnico las une en un proyecto común siguiendo docs/convenciones.md.
 

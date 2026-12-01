@@ -1,5 +1,5 @@
-# Convenciones para unir las salas — Equipo A
-Propuesta del lead técnico, 01/12/2026. Se cierra con el equipo el jueves 3/12 (anotarlo en docs/decisiones.md). Hasta entonces, cada sala sigue con sus propios nombres.
+# Convenciones para unir las salas — Equipo A (propuesta de futuro)
+Propuesta del lead técnico, 01/12/2026. **No es un compromiso de la 0.1 ni una norma vigente**: cada sala sigue con su propio código y sus propios nombres (decisión 006). Si el equipo llega a un consenso para unir las salas, esta es la base y se anotará en docs/decisiones.md.
 
 ## Nombres de recursos
 Minúsculas, con guion bajo y un prefijo de tipo:
@@ -29,8 +29,5 @@ Lo **compartido** no lleva código de sala y vive solo en el proyecto común: `o
 - **Pistas:** `global.pistas` es una lista de textos sin duplicados.
 - **Guardado:** `partida.ini` en la carpeta de guardado del juego, sin rutas escritas a mano.
 
-## Orden de unión
-1. El lead técnico crea `Juego/` con los objetos compartidos y mete la biblioteca (jueves 3/12).
-2. Cada responsable sube su proyecto por PR a su carpeta (ver docs/issues-v0.1.md) y, cuando esté el proyecto común, adapta su sala o la exporta como paquete local de GameMaker (Herramientas → paquete local; comprobad el nombre exacto del menú en vuestra versión).
-3. Se prueba cada sala dentro del proyecto común antes de fusionar. Un cambio de nombres nunca va mezclado con un cambio de comportamiento: son PR distintos.
-4. Sábado 12/12: se congela main.
+## Si se decide unir
+Se haría en un proyecto común, adaptando cada sala o importándola como paquete local de GameMaker, y probando cada una antes de fusionar. Los cambios de nombres irían en PR separados de los cambios de comportamiento. Sin fecha.
