@@ -1,3 +1,5 @@
+> **Histórico del sprint 1 (03/11/2026).** Sustituido por docs/issues-v0.1.md. Las issues de abajo hablan de un fantasma y de viajar al pasado, que la decisión 007 (02/12/2026) ya no contempla. Se conservan como registro y no son la planificación vigente.
+
 # Las 3 primeras issues del sprint 1
 
 Crea cada una en GitHub (Issues → New issue), con la etiqueta `sprint-1`. Quien lleva y quien revisa son siempre personas distintas.

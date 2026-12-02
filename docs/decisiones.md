@@ -1,17 +1,17 @@
 # Decisiones del equipo
 Una decisión por bloque, con fecha. No se borran: si cambiamos de idea, se añade otra.
 
-## 001 · Por qué esta idea (19/10/2026)
+## 001 · Por qué esta idea (19/10/2026) — parte sustituida por la 007 (02/12/2026)
 - Decisión: juego 2D pixel art de investigación, puzles y suspense donde el protagonista es un fantasma que investiga su muerte y viaja al pasado. Descartada: un juego de plataformas de acción 2D.
+- Nota del 02/12: el fantasma y el viaje al pasado quedan sustituidos por la decisión 007. Se mantiene el motivo de elegir un juego de puzles frente a uno de plataformas.
 - Por qué: con solo 100 € de presupuesto y cinco personas, un juego de investigación necesita pocos escenarios y poca animación, mientras que las plataformas piden mucho arte animado y ajuste fino. Además, un juego de PC no necesita servidor ni cobros recurrentes, y la mecánica de presente y pasado es nuestro rasgo diferencial frente a los juegos del género que conocemos.
 
 ## 002 · El stack (03/11/2026)
 - Producto de tipo juego, equipo de 5.
 - Decisión: GameMaker (lenguaje GML) para el juego en PC + Git/GitHub para el trabajo en equipo + publicación en Steam.
-- Por qué: es lo más aburrido que funciona para un juego 2D pixel art en PC; Iván lo conoce y puede guiar al resto, y se desarrolla gratis hasta el momento de publicar.
+- Por qué: es lo más aburrido que funciona para un juego 2D pixel art en PC; Hugo lo conoce y puede guiar al resto, y se desarrolla gratis hasta el momento de publicar.
 - Descartado: Unity, por ser demasiado pesado para un juego 2D con poco tiempo; y Godot, que es gratuito y buena opción, pero nadie del equipo lo domina. Godot queda como plan B si la licencia comercial de GameMaker fuera un problema.
-- Nos obliga a aprender: GML a fondo y trabajar con GameMaker en Git sin pisarnos los ficheros del proyecto; lo aprende todo el equipo, con Iván como referencia, y Hugo se especializa en el sistema de estados presente/pasado.
-- Lo que NO se construye todavía: más de un escenario, varios finales, gamepad, logros de Steam y la publicación en Steam.
+- Nos obliga a aprender: GML a fondo y trabajar con GameMaker en Git sin pisarnos los ficheros del proyecto; lo aprende todo el equipo, con Hugo como referencia, a demás Hugo se especializa en el sistema de estados presente/pasado (sustituido por la 007: ya no hay estados presente/pasado).
 
 ## 003 · Presupuesto y licencia (03/11/2026)
 - Decisión: la tarifa de Steam (100 $) sale del presupuesto del equipo (100 €); la licencia comercial de GameMaker Pro (≈ 100 $, a confirmar) se cubre con 20 € por integrante antes de publicar.
@@ -28,11 +28,24 @@ Una decisión por bloque, con fecha. No se borran: si cambiamos de idea, se aña
 ## 005 · Alcance de la 0.1: lo que ya funciona (01/12/2026)
 - Decisión: lo prometido en la 0.1 es lo que hay funcionando hoy: personaje de prueba con movimiento básico, restricciones de movimiento con colliders y gráficos provisionales. Es el máximo que se esperaba en este sprint. Lo que no está colocado en la sala no se considera implementado.
 - La casa tiene 4 salas (principal, cocina, biblioteca y despacho), cada una desarrollada por una persona en su propio proyecto de GameMaker. Iván hace solo el pixel art. Pasamos de las cinco estancias de la entrevista a cuatro.
-- Extras sin compromiso ni fecha: interacciones con objetos (estatua, diálogo, puerta con código; existen como objetos pero no están colocados en la sala), cambio fantasma/vivo, puzles de la historia, diario de pistas, guardado y unir las salas en un proyecto común. Cada miembro los prueba a su manera y no hay consenso; se incluirán ahora, más adelante o nunca.
+- Extras sin compromiso ni fecha: interacciones con objetos (estatua, diálogo, puerta con código; existen como objetos pero no están colocados en la sala), cambio fantasma/vivo (descartado el 02/12: decisión 007), puzles de la historia y guardado. Unir las salas en un proyecto común dejó de ser un extra: decisión 008. Cada miembro los prueba a su manera y no hay consenso; se incluirán ahora, más adelante o nunca.
 - Se simula: el personaje (uno de prueba en cada sala) y los gráficos que aún no están listos.
 - Por qué: prometer solo lo que existe evita enseñar el 14 algo que no funciona. Esto sustituye a la 004.
 
-## 006 · Salas en proyectos separados (01/12/2026)
+## 006 · Salas en proyectos separados (01/12/2026) — sustituida por la 008 (02/12/2026)
 - Decisión: de momento cada sala sigue en el proyecto de su responsable, con su propio código y sus propios nombres. No se normaliza ni se une nada como compromiso del sprint.
 - Por qué: no hay consenso sobre cómo unificar el movimiento, los nombres y las interacciones, y hacerlo a la fuerza antes de la demo arriesga lo que ya funciona.
 - Si se decide unirlas, la propuesta de reglas está en docs/convenciones.md y se anotará aquí como una decisión nueva.
+
+## 007 · Concepto: juego de resolver puzles (02/12/2026)
+- Sustituye a: la parte de la 001 que hacía del protagonista un fantasma que viaja al pasado, a la mención de estados presente/pasado de la 002 y al cambio fantasma/vivo como extra de la 005.
+- Decisión: el juego es un juego de resolver puzles en 2D y pixel art. Una persona va resolviendo puzles, se encuentra con distintos misterios y, al final, descubre la verdad de lo que ha pasado y por qué está en la casa. No hay viajes en el tiempo ni cambios de estado.
+- Por qué: la mecánica de cambio de estado no existe en el proyecto y no hay consenso sobre cómo construirla; el equipo prefiere centrar el juego en los puzles y en una historia que se descubre al resolverlos.
+- Qué cambia en la documentación: README (ficha), docs/demo.md, docs/entrevistas/entrevista.md, docs/equipo.md y docs/convenciones.md.
+- Qué no cambia: GameMaker, las 4 salas, el presupuesto y el alcance de la 0.1 (decisión 005).
+
+## 008 · La 0.1 es un único juego con las 4 salas unidas y ejecutable (02/12/2026)
+- Sustituye a: la 006 (salas en proyectos separados, sin unir) y a la parte de la 005 que dejaba la unión de las salas como extra.
+- Decisión: la 0.1 se presenta como un único juego de GameMaker con las 4 salas (principal, cocina, biblioteca y despacho) unidas y accesibles desde el juego, y se entrega también como ejecutable de Windows generado desde main, con versión y fecha en el README. El contenido sigue siendo el de la 005: personaje de prueba, movimiento, colliders y gráficos provisionales.
+- Por qué: el juego se promete con 4 salas, así que todas deben poder recorrerse desde el propio juego, y el ejecutable permite probarlo sin abrir GameMaker.
+- No cambia: cada sala conserva el código y los nombres de su responsable; normalizarlos (docs/convenciones.md) queda para un sprint posterior. Las interacciones con objetos, los puzles y el guardado siguen siendo extras sin fecha.

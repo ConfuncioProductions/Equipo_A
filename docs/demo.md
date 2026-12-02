@@ -4,31 +4,33 @@
 > Los textos entre [corchetes] los decide el equipo. La tabla de abajo tiene que decir **solo lo que de verdad se ve en main**.
 
 ## Qué se promete en la 0.1
-Lo que funciona hoy en la sala de la biblioteca: un personaje de prueba que se mueve por una sala 2D con gráficos provisionales y choca con el entorno mediante colliders. Es lo que se esperaba de este sprint. Lo que no está colocado en la sala no cuenta como implementado.
+Un único juego con las 4 salas de la casa (principal, cocina, biblioteca y despacho) unidas y accesibles desde el propio juego, también disponible como ejecutable de Windows. En ellas hay un personaje de prueba con gráficos provisionales que se mueve y choca con el entorno mediante colliders. Es lo que se esperaba de este sprint. Lo que no está colocado en las salas no cuenta como implementado.
 
-Todo lo demás (interacciones con objetos, diálogos, puerta con código, cambio fantasma/vivo, puzles de la historia, diario de pistas, guardado, unir las salas) son **extras a futuro**: cada miembro lo está probando a su manera y no hay consenso. No se prometen ni tienen fecha.
+El resto (examinar objetos, diálogos, puzles, puerta con código, diario de pistas y guardado) son **extras a futuro**: no se prometen ni tienen fecha.
 
 ## La persona de la demo
-[Nombre inventado, el de vuestras entrevistas], [edad y oficio]: aficionad@ a los juegos indie de misterio y puzles con pixel art. Hoy se asoma a la primera sala de la casa para ver cómo se siente moverse por ella.
+[Nombre inventado], [edad y oficio]: aficionad@ a los juegos de puzles y misterio con pixel art. Busca un juego pequeño donde la historia se descubra resolviendo puzles. Hoy recorre la casa para ver cómo se mueve uno por ella.
 
 ## El recorrido (lo que se verá en vivo)
-1. Se abre la sala de la biblioteca y aparece el personaje de prueba.
+1. Se abre el ejecutable de la 0.1 (sin abrir GameMaker) y aparece la sala [principal] con el personaje de prueba.
 2. Se mueve con las flechas por la sala.
-3. Choca con mesas, plantas y paredes y no los atraviesa (colliders).
-4. Se explica en voz alta qué es de prueba y qué quedará para más adelante.
+3. Choca con muebles y paredes y no los atraviesa (colliders).
+4. [Pasa de una sala a otra por [la zona de paso / puerta que se decida]] y recorre las 4 salas: principal, cocina, biblioteca y despacho.
+5. Se explica en voz alta qué es de prueba y qué queda para más adelante.
+
+En esta versión no hay nada que guardar, así que no hay paso de «cerrar y reabrir».
 
 ## Qué es real y qué no
 | Función del MVP | Estado | Cómo |
 |---|---|---|
-| Moverse por una sala y chocar con el entorno | ✅ hecho | Flechas; colliders con muebles y paredes. Personaje de prueba. |
-| Interacciones con objetos (examinar, diálogo, puerta con código) | ⏳ pendiente (extra) | Hay objetos creados en el proyecto, pero no están colocados en la sala: no cuentan como implementados. |
-| Cambio fantasma/vivo | ⏳ pendiente | Sin mecánica definitiva. No se espera en esta versión. |
-| Puzle de investigación completo | ⏳ pendiente | No se espera en esta versión. |
+| 1. Moverse por las salas 2D de la casa y chocar con el entorno | ✅ hecho | Flechas; colliders con muebles y paredes en las 4 salas, unidas en un único juego. Personaje de prueba. |
+| 2. Examinar objetos de la sala y leer su texto | ⏳ pendiente | Hay objetos con texto creados en el proyecto (una estatua con diálogo), pero no están colocados en las salas. |
+| 3. Resolver un puzle para avanzar a otra parte de la casa | ⏳ pendiente | Hay una puerta con código de prueba creada en el proyecto, pero no está colocada en ninguna sala. No hay puzle de la historia. |
 
-Gráficos provisionales y un personaje de prueba por sala. Las demás salas (cocina, despacho y principal) las desarrollan sus responsables en proyectos propios y se enseñan cuando estén subidas a main, con su propio código y sus propios nombres.
+Gráficos provisionales y un personaje de prueba en cada sala; cada sala conserva el código y los nombres de su responsable.
 
 ## Plan B
-Si falla [el ordenador de la demo]: [segundo portátil con el repositorio clonado y GameMaker instalado]. Un vídeo solo sirve de respaldo y se dice como tal; no sustituye a la demo en vivo.
+Si falla [el ordenador de la demo]: [segundo portátil con el repositorio clonado y GameMaker instalado] y [el ejecutable de Windows en un USB]. Un vídeo solo sirve de respaldo y se dice como tal; no sustituye a la demo en vivo.
 
 ## Los números
 - Coste al mes: 0 € (juego de PC, sin servidor).
@@ -37,4 +39,4 @@ Si falla [el ordenador de la demo]: [segundo portátil con el repositorio clonad
 - Copias para no perder dinero: ≈ 29.
 
 ## Lo siguiente
-Extras a estudiar sin compromiso: poner en común los proyectos de las salas, el cambio fantasma/vivo y los puzles. Se decidirá en el equipo cuando haya consenso.
+Primer paso del siguiente sprint, a confirmar por el equipo: [colocar en las salas los objetos que ya están creados (estatua, diálogo y puerta con código)], porque son lo que convierte el movimiento en el primer puzle. Después, [unificar el movimiento y los nombres entre salas].
