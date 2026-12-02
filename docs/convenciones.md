@@ -1,5 +1,5 @@
-# Convenciones para unir las salas — Equipo A (propuesta de futuro)
-Propuesta del lead técnico, 01/12/2026. **No es un compromiso de la 0.1 ni una norma vigente**: cada sala sigue con su propio código y sus propios nombres (decisión 006). Si el equipo llega a un consenso para unir las salas, esta es la base y se anotará en docs/decisiones.md.
+# Convenciones del proyecto unido — Equipo A (propuesta para un sprint posterior)
+Propuesta del lead técnico, 01/12/2026 (revisada el 02/12/2026). **No es una norma vigente de la 0.1**: las 4 salas están unidas en un único juego, pero cada una conserva su propio código y sus propios nombres (decisión 008). Si el equipo decide normalizarlos, esta es la base y se anotará en docs/decisiones.md.
 
 ## Nombres de recursos
 Minúsculas, con guion bajo y un prefijo de tipo:
@@ -25,9 +25,8 @@ Lo **compartido** no lleva código de sala y vive solo en el proyecto común: `o
 - **Interacción:** lo examinable tiene como padre `obj_interactuable` y una variable `texto`. El jugador interactúa a menos de 32 px con E.
 - **Diálogo:** una sola función, `mostrar_dialogo(texto)`. La caja se dibuja según el tamaño de la GUI, sin coordenadas fijas.
 - **Puertas entre salas:** `obj_puerta_sala` con una variable `destino` (la sala a la que lleva).
-- **Estado:** `global.forma` vale `"fantasma"` o `"vivo"` y empieza en `"fantasma"`. Nadie lo usa hasta que se decida la mecánica.
 - **Pistas:** `global.pistas` es una lista de textos sin duplicados.
 - **Guardado:** `partida.ini` en la carpeta de guardado del juego, sin rutas escritas a mano.
 
-## Si se decide unir
-Se haría en un proyecto común, adaptando cada sala o importándola como paquete local de GameMaker, y probando cada una antes de fusionar. Los cambios de nombres irían en PR separados de los cambios de comportamiento. Sin fecha.
+## Si se decide normalizar
+Se haría sala a sala, probando cada una antes de fusionar. Los cambios de nombres irían en PR separados de los cambios de comportamiento. Sin fecha.

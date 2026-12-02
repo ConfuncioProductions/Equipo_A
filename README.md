@@ -1,60 +1,58 @@
-# Equipo A — ficha v1 (actualizada el 1 dic 2026)
+# Equipo A — ficha v1 (actualizada el 2 dic 2026)
 
-> Un juego 2D pixel art de investigación, puzles y suspense para PC, hecho en GameMaker: eres un fantasma que no sabe por qué murió y puede viajar al pasado, cuando aún estaba vivo, para descubrirlo. Estado: versión 0.1 = lo que ya funciona (movimiento y colliders) (cuatro salas en proyectos separados, sin unir).
+> Un juego de resolver puzles en 2D y pixel art para PC, hecho en GameMaker: una persona va resolviendo puzles, se encuentra con distintos misterios y acaba descubriendo la verdad de lo que ha pasado y por qué está en la casa. Estado: versión 0.1 = la casa con sus 4 salas unidas en un único juego, con movimiento y colliders.
 
 **Equipo:** Salva Llácer Ivars (producto) · Iván Gómez Navarro (pixel art) · Borja Albert Bataller (calidad) · Hugo Signes Sisternes (sistemas de juego) · Al Hayy Castellá García (lead técnico). Detalle y reparto de salas en docs/equipo.md.
 
 ## Cómo arrancar la versión 0.1
-Hoy hay un proyecto de GameMaker por sala, cada uno en la carpeta de su responsable. Todavía no existe el juego unido.
+**Sin instalar nada (Windows):** ejecutable de la 0.1 en [enlace o carpeta de descarga] · versión [0.1] · fecha [dd/mm/2026] · generado desde main. Se abre con doble clic y no necesita GameMaker.
 
-1. Instala GameMaker (el proyecto de la biblioteca se creó con la versión **2026.0.0.16**; la gratuita basta para probar).
+**Desde el código (el juego unido, con las 4 salas):**
+1. Instala GameMaker (el proyecto se creó con la versión **2026.0.0.16**; la gratuita basta para probar).
 2. Clona el repositorio.
-3. Abre el proyecto de la sala que quieras probar y pulsa Ejecutar (F5):
-   - Biblioteca: `Al_Hayy/Biblioteca_AH/Biblioteca_AH.yyp`
-   - Cocina, despacho y sala principal: pendientes de subir (ver tabla de docs/demo.md).
-4. Controles (sala Biblioteca): flechas para mover.
+3. Abre `[ruta del proyecto unido].yyp` y pulsa Ejecutar (F5).
+4. Controles: flechas para mover.
 
-No necesita claves ni servidor (ver .env.example). Unir las salas es una idea de futuro sin fecha: docs/arquitectura.md y docs/convenciones.md.
+No necesita claves ni servidor (ver .env.example). Los proyectos de cada sala de los que sale el juego unido siguen en las carpetas de su responsable.
 
 ## El problema
 
-Un jugador aficionado a los juegos indie de misterio y puzles se queda con ganas de investigaciones donde descubrir la verdad dependa de **cuándo** mira y no solo de **dónde** mira. Cuando termina los pocos juegos del género que conoce, le cuesta encontrar uno con una mecánica de tiempo propia, estética pixel art y una historia que le haga sentir curiosidad y tensión.
+A quien le gustan los juegos de puzles con misterio y estética pixel art le cuesta encontrar uno pequeño y claro, donde la historia se vaya descubriendo al resolver los puzles y no a base de largas explicaciones. Cuando termina los pocos que conoce del género, se queda sin algo que jugar.
 
 Comprobado con entrevistas: **todavía no hay entrevistas a jugadores**. El fichero docs/entrevistas/entrevista.md es una entrevista al propio equipo sobre el proyecto. Una prueba con alguien de fuera del curso es un extra sin fecha; si se hace, se registra en docs/entrevistas/.
 
 ## Para quién
 
-- **Quién lo usa:** jugadores de PC aficionados a los juegos indie de puzles, misterio y suspense con estética pixel art.
+- **Quién lo usa:** jugadores de PC aficionados a los juegos indie de puzles y misterio con estética pixel art.
 - **Quién paga:** el mismo jugador, comprando el juego una sola vez en Steam.
-- **El primer cliente:** jugadores de nuestro entorno (compañeros del ciclo y de clase que juegan a indies de misterio) y comunidades de itch.io y Discord de juegos de puzles y misterio, donde enseñaremos la demo.
+- **El primer cliente:** jugadores de nuestro entorno (compañeros del ciclo y de clase que juegan a indies de misterio y puzles) y comunidades de itch.io y Discord de juegos de puzles y misterio, donde enseñaremos la demo.
 
 ## Cómo lo resuelve hoy
 
 El jugador acude a juegos que ya existen y que cubren una parte de lo que busca:
 
-- **Ghost Trick: Phantom Detective:** un fantasma que investiga su propia muerte, muy cercano a nuestra premisa, pero con otra mecánica (manipular objetos para cambiar el destino en los últimos minutos) y sin estética pixel art.
-- **Return of the Obra Dinn:** investigación deductiva de muertes con mucha atención al detalle, pero no hay viaje en el tiempo jugable ni un protagonista fantasma.
-- **The Last Door:** suspense en pixel art con puzles, pero es una aventura gráfica clásica sin una mecánica propia de presente y pasado.
+- **Return of the Obra Dinn:** misterio que se resuelve observando y deduciendo, con mucho detalle, pero en otra estética y con un tipo de juego distinto al de recorrer salas resolviendo puzles.
+- **The Last Door:** aventura de misterio en pixel art con puzles, pero está pensada como una aventura gráfica clásica por episodios.
+- **Machinarium:** puzles con mucha personalidad, pero con arte dibujado a mano, no pixel art.
 
-Ninguno combina las tres cosas a la vez: **protagonista fantasma + pixel art + alternar entre presente y pasado de la misma sala para resolver puzles**. Eso es lo que ofrecemos.
+Ninguno de ellos es un juego pequeño de **puzles encadenados en una sola casa, en pixel art cenital**, donde cada puzle resuelto descubre un poco más de lo que ha pasado. Eso es lo que ofrecemos.
 
 ## Nuestra solución
 
-Un juego para PC, hecho en GameMaker, ambientado en una antigua casa familiar. El jugador encarna a un fantasma que investiga su propia muerte: examina pistas, y en forma de fantasma o de vivo (en el pasado) interactúa con distintos elementos para resolver los puzles que lo conectan todo. La casa tiene **4 salas**: principal, cocina, biblioteca y despacho.
+Un juego para PC, hecho en GameMaker, que transcurre en una casa de **4 salas**: principal, cocina, biblioteca y despacho. El jugador controla a una persona que se mueve por la casa, examina objetos y resuelve puzles; cada misterio que se encuentra la acerca a descubrir la verdad de lo que ha pasado y por qué está allí.
 
 ## El MVP (3 funciones como máximo)
 
-1. **Explorar y examinar pistas como fantasma:** moverse por las salas 2D, chocar con el entorno y examinar objetos.
-2. **Cambiar entre fantasma y vivo (viaje al pasado):** cambiar de estado para ver y hacer cosas que en el otro estado no se pueden.
-3. **Un puzle de investigación completo:** combinar pistas para desbloquear un avance de la historia.
+1. **Moverse por las salas 2D de la casa y chocar con el entorno.**
+2. **Examinar objetos de la sala y leer su texto.**
+3. **Resolver un puzle para avanzar a otra parte de la casa.**
 
-**Qué incluye la versión 0.1:** solo lo que ya funciona (movimiento del personaje de prueba y colliders, con gráficos provisionales). Las funciones 2 y 3 son el objetivo del producto, pero **no se prometen en esta versión**: se prueban a futuro, sin fecha. Estado detallado en docs/demo.md.
+**Qué incluye la versión 0.1:** las 4 salas unidas en un único juego (y disponible como ejecutable de Windows), con un personaje de prueba, gráficos provisionales, movimiento y colliders: es la función 1. Las funciones 2 y 3 son el objetivo del producto, pero **no se prometen en esta versión**: hay objetos creados en el proyecto que aún no están colocados en las salas. Estado detallado en docs/demo.md.
 
-**Lo que NO hacemos todavía:** varios finales, banda sonora completa, traducción a otros idiomas, mando/gamepad, logros de Steam y publicación en Steam.
 
 ## Modelo de ingresos
 
-- **Quién paga, por qué y cuánto:** el jugador compra el juego una vez en Steam, porque quiere una investigación con una mecánica de tiempo propia. Precio de partida: **9,99 €**, que contrastaremos en las entrevistas.
+- **Quién paga, por qué y cuánto:** el jugador compra el juego una vez en Steam, porque quiere un misterio en pixel art que descubrir resolviendo puzles. Precio de partida: **9,99 €**, que contrastaremos en las entrevistas.
 - **Coste al mes:** servidor 0 € (juego de PC, sin servidor) + dominio 0 € + IA/APIs 0 € + otros 0 € = **0 €/mes**.
 - **Costes de pago único:** tarifa de Steam de **100 $** por juego (≈ 100 €; se recupera cuando el juego llega a 1.000 $ de ingresos brutos en Steam) + licencia comercial **GameMaker Pro**, de pago único (**≈ 100 $** según el precio anunciado en 2023; a confirmar en gamemaker.io antes de comprar) = **≈ 200 €** en total. Hasta publicar desarrollamos con la versión gratuita (uso no comercial).
 - **Presupuesto:** el equipo dispone de 100 €, que cubren la tarifa de Steam. Para la licencia de GameMaker Pro cada integrante aportará 20 € (5 × 20 € = 100 €) antes de publicar.
@@ -63,11 +61,12 @@ Un juego para PC, hecho en GameMaker, ambientado en una antigua casa familiar. E
 
 ## Qué ha cambiado desde la v0
 
-- Recortamos el alcance a **un solo nivel** (la casa, con 4 salas) y **un único final**; los finales alternativos quedan para una v2. La 0.1 promete solo lo que ya funciona.
+- El juego pasa a ser un **juego de resolver puzles** sin viajes en el tiempo ni cambios de estado (decisión 007 en docs/decisiones.md).
+- Recortamos el alcance a **un solo nivel** (la casa, con 4 salas) y **un único final**; La 0.1 promete solo lo que ya funciona.
 - Hemos afinado las cuentas: la v0 solo contaba los 100 € de Steam y ahora incluimos la licencia comercial de GameMaker, lo que sube el punto de equilibrio de 15 a 29 copias.
-- Del plan de cinco estancias que se contó en la entrevista pasamos a **4 salas** (principal, cocina, biblioteca y despacho). Decisión 005 en docs/decisiones.md.
-- Las entrevistas con jugadores validarán el precio y la mecánica; lo que digan se anotará aquí en la v2.
+- Del plan de cinco estancias que se contó en la entrevista pasamos a **4 salas** (principal, cocina, biblioteca y despacho), unidas en un único juego con ejecutable de Windows. Decisiones 005 y 008.
+- Las entrevistas con jugadores validarán el precio y el juego; lo que digan se anotará aquí en la v2.
 
 ## El mayor riesgo
 
-Que la mecánica de **cambiar entre fantasma y vivo** sea demasiado compleja de construir en GameMaker por cinco personas con poco tiempo, y que el juego quede sin su rasgo diferencial. Se planteó un prototipo de una sala con dos estados antes del 17 de noviembre y **no se hizo**: cada sala se desarrolló por separado y hoy no hay mecánica definitiva. Por eso no se promete en la 0.1 (decisión 005); se intentará más adelante y, si no funciona, se simplificará la mecánica y se anotará en docs/decisiones.md.
+Que mantener unidas las cuatro salas cueste más de lo previsto: cada miembro desarrolló la suya con sus propios nombres y su propio código de movimiento, y la 0.1 las junta sin normalizarlas (decisión 008). Si el código de cada sala no se unifica en los siguientes sprints, añadir puzles y objetos a varias salas a la vez será más lento y propenso a errores. Se irá unificando poco a poco y se anotará en docs/decisiones.md.
