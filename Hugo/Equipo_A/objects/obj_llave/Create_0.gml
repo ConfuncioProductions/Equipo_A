@@ -1,0 +1,2 @@
+descubierta = false;
+depth = -y;
