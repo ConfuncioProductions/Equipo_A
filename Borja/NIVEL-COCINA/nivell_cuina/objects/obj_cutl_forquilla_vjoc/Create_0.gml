@@ -1,0 +1,10 @@
+placed = false;
+dragging = false;
+drag_off_x = 0;
+drag_off_y = 0;
+depth = 70;
+image_alpha = 1;
+home_x = x;
+home_y = y;
+tgt_x = 560;
+tgt_y = 384;
