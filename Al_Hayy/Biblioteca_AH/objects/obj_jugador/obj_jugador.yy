@@ -1,6 +1,6 @@
 {
   "$GMObject":"",
-  "%Name":"Tester",
+  "%Name":"obj_jugador",
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
     {"$GMEvent":"v1","%Name":"","collisionObjectId":{"name":"obj_colision","path":"objects/obj_colision/obj_colision.yy",},"eventNum":0,"eventType":4,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
@@ -8,7 +8,7 @@
     {"$GMEvent":"v1","%Name":"","collisionObjectId":{"name":"Planta_O","path":"objects/Planta_O/Planta_O.yy",},"eventNum":0,"eventType":4,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
-  "name":"Tester",
+  "name":"obj_jugador",
   "overriddenProperties":[],
   "parent":{
     "name":"Objetos",

@@ -12,6 +12,7 @@
     {"name":"Lampara","order":4,"path":"objects/Lampara/Lampara.yy",},
     {"name":"Mesa_O","order":7,"path":"objects/Mesa_O/Mesa_O.yy",},
     {"name":"obj_colision","order":1,"path":"objects/obj_colision/obj_colision.yy",},
+    {"name":"obj_control_guardado","order":9,"path":"objects/obj_control_guardado/obj_control_guardado.yy",},
     {"name":"obj_dialogo","order":5,"path":"objects/obj_dialogo/obj_dialogo.yy",},
     {"name":"obj_puerta","order":6,"path":"objects/obj_puerta/obj_puerta.yy",},
     {"name":"Planta_O","order":8,"path":"objects/Planta_O/Planta_O.yy",},
