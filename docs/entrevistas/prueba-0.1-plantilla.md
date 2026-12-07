@@ -1,5 +1,5 @@
-# Prueba de la 0.1 — [nombre o apodo de la persona]
-Fecha: 07/12/26 · Quién la observó: Gabriel · Versión probada v1
+# Prueba de la 0.1 — Gabriel
+Fecha: 07/12/26 · Supervisor de la prueba: Al Hayy · Versión probada v1
 
 ## Quién es
 51, juega a juegos de misterio y muestra una gran predisposición a pagar por un juego así.
