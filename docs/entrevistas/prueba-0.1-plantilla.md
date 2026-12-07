@@ -1,17 +1,16 @@
 # Prueba de la 0.1 — [nombre o apodo de la persona]
-Fecha: [dd/mm/2026] · Quién la observó: [nombre] · Versión probada: [enlace o commit]
+Fecha: 07/12/26 · Quién la observó: Gabriel · Versión probada v1
 
 ## Quién es
-[Edad aproximada, a qué juega, si pagaría por un juego así. Sin datos personales sensibles.]
+51, juega a juegos de misterio y muestra una gran predisposición a pagar por un juego así.
 
 ## Qué hizo
-[Paso a paso, tal y como lo hizo, sin ayuda.]
+Ejecución de cada una de las salas del juego y prueba del movimiento y colliders de cada una.
 
 ## Dónde se atascó
-[Qué no entendió, qué pulsó sin que pasara nada, cuánto tardó.]
+Al ser una demo de carcterísticas limitadas, no ha tenido ningún problema al probarla.
 
 ## Qué dijo
-[Frases textuales, lo que le gustó y lo que no.]
+"Un pixel art 2D de gran calidad y mecánicas de movimiento sólidas."
 
-## Qué cambiamos por esto
-[Cambios en el juego, en la ficha (README) y en el modelo de ingresos.]
+

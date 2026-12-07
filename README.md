@@ -80,3 +80,7 @@ Un juego para PC, hecho en GameMaker, que transcurre en una casa de **4 salas**:
 ## El mayor riesgo
 
 Que unir las cuatro salas en un único juego, cuando toque, cueste más de lo previsto: cada miembro desarrolló la suya con sus propios nombres y su propio código de movimiento, y no todos los proyectos usan la misma versión de GameMaker. En esta entrega se presentan por separado (decisión 009); la unión y la normalización quedan para un sprint posterior y se anotarán en docs/decisiones.md.
+
+## Consideraciones técnicas
+
+Se requiere la protección de la rama main en lo respectivo a PRs sin revisión, lo cuál está implementado para todos los usuarios salvo para Al Hayy, que cuenta con un bypass ya que, como lead técnico, requiere hacer cambios recurrentes en el repositorio y no puede depender de la aprobación de otro usuario.
