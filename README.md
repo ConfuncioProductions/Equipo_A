@@ -1,19 +1,28 @@
-# Equipo A — ficha v1 (actualizada el 2 dic 2026)
+# Equipo A — ficha v1 (actualizada el 5 dic 2026)
 
-> Un juego de resolver puzles en 2D y pixel art para PC, hecho en GameMaker: una persona va resolviendo puzles, se encuentra con distintos misterios y acaba descubriendo la verdad de lo que ha pasado y por qué está en la casa. Estado: versión 0.1 = la casa con sus 4 salas unidas en un único juego, con movimiento y colliders.
+> Un juego de resolver puzles en 2D y pixel art para PC, hecho en GameMaker: una persona va resolviendo puzles, se encuentra con distintos misterios y acaba descubriendo la verdad de lo que ha pasado y por qué está en la casa. Estado: versión 0.1 = cuatro proyectos de GameMaker, uno por sala de la casa, cada uno con movimiento y colliders.
 
 **Equipo:** Salva Llácer Ivars (producto) · Iván Gómez Navarro (pixel art) · Borja Albert Bataller (calidad) · Hugo Signes Sisternes (sistemas de juego) · Al Hayy Castellá García (lead técnico). Detalle y reparto de salas en docs/equipo.md.
 
 ## Cómo arrancar la versión 0.1
-**Sin instalar nada (Windows):** ejecutable de la 0.1 en [enlace o carpeta de descarga] · versión [0.1] · fecha [dd/mm/2026] · generado desde main. Se abre con doble clic y no necesita GameMaker.
+La 0.1 son cuatro proyectos de GameMaker independientes, uno por sala, cada uno en la carpeta de su responsable (decisión 009). Para probar una sala:
 
-**Desde el código (el juego unido, con las 4 salas):**
-1. Instala GameMaker (el proyecto se creó con la versión **2026.0.0.16**; la gratuita basta para probar).
+1. Instala GameMaker (la gratuita basta para probar).
 2. Clona el repositorio.
-3. Abre `[ruta del proyecto unido].yyp` y pulsa Ejecutar (F5).
-4. Controles: flechas para mover.
+3. Abre el `.yyp` de la sala que quieras y pulsa Ejecutar (F5):
 
-No necesita claves ni servidor (ver .env.example). Los proyectos de cada sala de los que sale el juego unido siguen en las carpetas de su responsable.
+| Sala | Proyecto | Versión de GameMaker |
+|---|---|---|
+| Biblioteca | `Al_Hayy/Biblioteca_AH/Biblioteca_AH.yyp` | 2026.0.0.16 |
+| Cocina | `Borja/NIVEL-COCINA/nivell_cuina/nivell_cuina.yyp` | 2026.0.0.16 |
+| Despacho | `Salva/Nivel_Despacho/Despacho_prototipo_v2/Despacho_Prototipo_v2.yyp` | 2026.0.0.16 |
+| Sala principal | `Hugo/Equipo_A/Equipo_A.yyp` | 2024.14.4.222 |
+
+Si abres el de la sala principal con GameMaker 2026, el programa lo convertirá a su versión: trabaja sobre una copia o avisa antes de subir cambios.
+
+Controles: flechas del teclado para mover [en la cocina también WASD; confirmar las teclas de la sala principal].
+
+No necesita claves ni servidor (ver .env.example).
 
 ## El problema
 
@@ -47,8 +56,9 @@ Un juego para PC, hecho en GameMaker, que transcurre en una casa de **4 salas**:
 2. **Examinar objetos de la sala y leer su texto.**
 3. **Resolver un puzle para avanzar a otra parte de la casa.**
 
-**Qué incluye la versión 0.1:** las 4 salas unidas en un único juego (y disponible como ejecutable de Windows), con un personaje de prueba, gráficos provisionales, movimiento y colliders: es la función 1. Las funciones 2 y 3 son el objetivo del producto, pero **no se prometen en esta versión**: hay objetos creados en el proyecto que aún no están colocados en las salas. Estado detallado en docs/demo.md.
+**Qué incluye la versión 0.1:** los cuatro proyectos, uno por sala, cada uno con un personaje de prueba, gráficos provisionales, movimiento y colliders: es la función 1. Las funciones 2 y 3 son el objetivo del producto, pero **no se prometen en esta versión**: existen pruebas sueltas en algunas salas (funciones y dinámicas para familiarizarse con GameMaker y adaptarlas más adelante) y no hay un puzle de la historia que las conecte. Estado detallado en docs/demo.md.
 
+**Lo que NO hacemos todavía:** unir las salas en un único juego y generar un ejecutable de Windows (decisión 009).
 
 ## Modelo de ingresos
 
@@ -64,9 +74,9 @@ Un juego para PC, hecho en GameMaker, que transcurre en una casa de **4 salas**:
 - El juego pasa a ser un **juego de resolver puzles** sin viajes en el tiempo ni cambios de estado (decisión 007 en docs/decisiones.md).
 - Recortamos el alcance a **un solo nivel** (la casa, con 4 salas) y **un único final**; La 0.1 promete solo lo que ya funciona.
 - Hemos afinado las cuentas: la v0 solo contaba los 100 € de Steam y ahora incluimos la licencia comercial de GameMaker, lo que sube el punto de equilibrio de 15 a 29 copias.
-- Del plan de cinco estancias que se contó en la entrevista pasamos a **4 salas** (principal, cocina, biblioteca y despacho), unidas en un único juego con ejecutable de Windows. Decisiones 005 y 008.
+- Del plan de cinco estancias que se contó en la entrevista pasamos a **4 salas** (principal, cocina, biblioteca y despacho), cada una en su propio proyecto. Decisiones 005 y 009.
 - Las entrevistas con jugadores validarán el precio y el juego; lo que digan se anotará aquí en la v2.
 
 ## El mayor riesgo
 
-Que mantener unidas las cuatro salas cueste más de lo previsto: cada miembro desarrolló la suya con sus propios nombres y su propio código de movimiento, y la 0.1 las junta sin normalizarlas (decisión 008). Si el código de cada sala no se unifica en los siguientes sprints, añadir puzles y objetos a varias salas a la vez será más lento y propenso a errores. Se irá unificando poco a poco y se anotará en docs/decisiones.md.
+Que unir las cuatro salas en un único juego, cuando toque, cueste más de lo previsto: cada miembro desarrolló la suya con sus propios nombres y su propio código de movimiento, y no todos los proyectos usan la misma versión de GameMaker. En esta entrega se presentan por separado (decisión 009); la unión y la normalización quedan para un sprint posterior y se anotarán en docs/decisiones.md.

@@ -1,5 +1,5 @@
-# Convenciones del proyecto unido — Equipo A (propuesta para un sprint posterior)
-Propuesta del lead técnico, 01/12/2026 (revisada el 02/12/2026). **No es una norma vigente de la 0.1**: las 4 salas están unidas en un único juego, pero cada una conserva su propio código y sus propios nombres (decisión 008). Si el equipo decide normalizarlos, esta es la base y se anotará en docs/decisiones.md.
+# Convenciones para unir las salas — Equipo A (propuesta de futuro)
+Propuesta del lead técnico, 01/12/2026 (revisada el 05/12/2026). **No es una norma vigente de la 0.1**: cada sala es un proyecto separado con su propio código y sus propios nombres (decisión 009). Si el equipo decide unirlas y normalizarlas, esta es la base y se anotará en docs/decisiones.md.
 
 ## Nombres de recursos
 Minúsculas, con guion bajo y un prefijo de tipo:
@@ -28,5 +28,5 @@ Lo **compartido** no lleva código de sala y vive solo en el proyecto común: `o
 - **Pistas:** `global.pistas` es una lista de textos sin duplicados.
 - **Guardado:** `partida.ini` en la carpeta de guardado del juego, sin rutas escritas a mano.
 
-## Si se decide normalizar
-Se haría sala a sala, probando cada una antes de fusionar. Los cambios de nombres irían en PR separados de los cambios de comportamiento. Sin fecha.
+## Si se decide unir y normalizar
+Se haría en un proyecto común y sala a sala, probando cada una antes de fusionar. Los cambios de nombres irían en PR separados de los cambios de comportamiento. Sin fecha.
