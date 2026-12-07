@@ -32,11 +32,11 @@ En esta entrevista conoceremos el proceso de desarrollo de un videojuego indepen
 
 ### 6. ¿Cuál está siendo uno de los mayores retos a la hora de desarrollar el juego?
 
-**Equipo de desarrollo:** Uno de los principales retos es conseguir que los puzles tengan sentido dentro de la historia y que no parezcan elementos independientes. A nivel técnico, cada miembro desarrolló su sala con sus propios sistemas, así que el reto ha sido juntar las cuatro salas en un único juego y mantenerlas funcionando.
+**Equipo de desarrollo:** Uno de los principales retos es conseguir que los puzles tengan sentido dentro de la historia y que no parezcan elementos independientes. A nivel técnico, cada miembro desarrolló su sala con sus propios sistemas, así que el reto es que, cuando toque unirlas en un único juego, todas encajen.
 
 ### 7. ¿Cómo está organizada la casa y quién desarrolla cada parte?
 
-**Equipo de desarrollo:** La casa tiene cuatro salas: principal, cocina, biblioteca y despacho. Cada una la desarrolló un miembro del equipo, mientras que Iván se ocupa del pixel art, y están unidas en un único juego que también se entrega como ejecutable de Windows. De momento utilizamos gráficos provisionales y un personaje de prueba, con movimiento básico y restricciones de movimiento mediante colliders.
+**Equipo de desarrollo:** La casa tiene cuatro salas: principal, cocina, biblioteca y despacho. Cada una la desarrolla un miembro del equipo en su propio proyecto, mientras que Iván se ocupa del pixel art. De momento utilizamos gráficos provisionales y un personaje de prueba, con movimiento básico y restricciones de movimiento mediante colliders.
 
 ### 8. Para terminar, ¿qué esperáis que se lleve el jugador después de completar el videojuego?
 

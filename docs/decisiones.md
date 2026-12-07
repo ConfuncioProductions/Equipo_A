@@ -28,7 +28,7 @@ Una decisión por bloque, con fecha. No se borran: si cambiamos de idea, se aña
 ## 005 · Alcance de la 0.1: lo que ya funciona (01/12/2026)
 - Decisión: lo prometido en la 0.1 es lo que hay funcionando hoy: personaje de prueba con movimiento básico, restricciones de movimiento con colliders y gráficos provisionales. Es el máximo que se esperaba en este sprint. Lo que no está colocado en la sala no se considera implementado.
 - La casa tiene 4 salas (principal, cocina, biblioteca y despacho), cada una desarrollada por una persona en su propio proyecto de GameMaker. Iván hace solo el pixel art. Pasamos de las cinco estancias de la entrevista a cuatro.
-- Extras sin compromiso ni fecha: interacciones con objetos (estatua, diálogo, puerta con código; existen como objetos pero no están colocados en la sala), cambio fantasma/vivo (descartado el 02/12: decisión 007), puzles de la historia y guardado. Unir las salas en un proyecto común dejó de ser un extra: decisión 008. Cada miembro los prueba a su manera y no hay consenso; se incluirán ahora, más adelante o nunca.
+- Extras sin compromiso ni fecha: interacciones con objetos (estatua, diálogo, puerta con código; existen como objetos pero no están colocados en la sala), cambio fantasma/vivo (descartado el 02/12: decisión 007), puzles de la historia y guardado. Unir las salas en un proyecto común dejó de ser un extra (decisión 008) y volvió a serlo con la 009. Cada miembro los prueba a su manera y no hay consenso; se incluirán ahora, más adelante o nunca.
 - Se simula: el personaje (uno de prueba en cada sala) y los gráficos que aún no están listos.
 - Por qué: prometer solo lo que existe evita enseñar el 14 algo que no funciona. Esto sustituye a la 004.
 
@@ -44,8 +44,15 @@ Una decisión por bloque, con fecha. No se borran: si cambiamos de idea, se aña
 - Qué cambia en la documentación: README (ficha), docs/demo.md, docs/entrevistas/entrevista.md, docs/equipo.md y docs/convenciones.md.
 - Qué no cambia: GameMaker, las 4 salas, el presupuesto y el alcance de la 0.1 (decisión 005).
 
-## 008 · La 0.1 es un único juego con las 4 salas unidas y ejecutable (02/12/2026)
+## 008 · La 0.1 es un único juego con las 4 salas unidas y ejecutable (02/12/2026) — sustituida por la 009 (05/12/2026)
 - Sustituye a: la 006 (salas en proyectos separados, sin unir) y a la parte de la 005 que dejaba la unión de las salas como extra.
 - Decisión: la 0.1 se presenta como un único juego de GameMaker con las 4 salas (principal, cocina, biblioteca y despacho) unidas y accesibles desde el juego, y se entrega también como ejecutable de Windows generado desde main, con versión y fecha en el README. El contenido sigue siendo el de la 005: personaje de prueba, movimiento, colliders y gráficos provisionales.
 - Por qué: el juego se promete con 4 salas, así que todas deben poder recorrerse desde el propio juego, y el ejecutable permite probarlo sin abrir GameMaker.
 - No cambia: cada sala conserva el código y los nombres de su responsable; normalizarlos (docs/convenciones.md) queda para un sprint posterior. Las interacciones con objetos, los puzles y el guardado siguen siendo extras sin fecha.
+
+## 009 · La 0.1 son 4 proyectos separados, sin unir ni ejecutable (05/12/2026)
+- Sustituye a: la 008 (un único juego con las 4 salas unidas y ejecutable de Windows).
+- Decisión: la 0.1 se presenta como cuatro proyectos de GameMaker independientes, uno por sala (principal, cocina, biblioteca y despacho), cada uno en la carpeta de su responsable. Unir las salas en un único juego y generar un ejecutable de Windows dejan de prometerse en este sprint y pasan a extras sin fecha.
+- Por qué: el profesor indicó en clase el 04/12 que la demo puede enseñarse con los proyectos separados; no hace falta unirlos en un único ejecutable para esta entrega.
+- No cambia: el contenido prometido de la 0.1 sigue siendo el de la 005 (personaje de prueba, movimiento, colliders y gráficos provisionales en cada sala). Cada sala conserva su código y sus nombres.
+- Lo siguiente: cuando se decida unirlas, se anotará como una decisión nueva (propuesta de reglas en docs/convenciones.md).
