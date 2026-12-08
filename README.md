@@ -28,7 +28,7 @@ No necesita claves ni servidor (ver .env.example).
 
 A quien le gustan los juegos de puzles con misterio y estética pixel art le cuesta encontrar uno pequeño y claro, donde la historia se vaya descubriendo al resolver los puzles y no a base de largas explicaciones. Cuando termina los pocos que conoce del género, se queda sin algo que jugar.
 
-Comprobado con entrevistas: **todavía no hay entrevistas a jugadores**. El fichero docs/entrevistas/entrevista.md es una entrevista al propio equipo sobre el proyecto. Una prueba con alguien de fuera del curso es un extra sin fecha; si se hace, se registra en docs/entrevistas/.
+Comprobado con entrevistas: El fichero docs/entrevistas/entrevista.md es una entrevista al propio equipo sobre el proyecto. Hay dos pruebas con personas externas al curso registradas en docs/entrevistas/prueba-01.md y docs/entrevistas/prueba2-0.1.md.
 
 ## Para quién
 
