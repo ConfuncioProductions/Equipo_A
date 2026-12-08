@@ -13,6 +13,8 @@ Una decisión por bloque, con fecha. No se borran: si cambiamos de idea, se aña
 - Descartado: Unity, por ser demasiado pesado para un juego 2D con poco tiempo; y Godot, que es gratuito y buena opción, pero nadie del equipo lo domina. Godot queda como plan B si la licencia comercial de GameMaker fuera un problema.
 - Nos obliga a aprender: GML a fondo y trabajar con GameMaker en Git sin pisarnos los ficheros del proyecto; lo aprende todo el equipo, con Hugo como referencia, a demás Hugo se especializa en el sistema de estados presente/pasado (sustituido por la 007: ya no hay estados presente/pasado).
 
+*(Corrección del 08/12: donde decía Iván debía decir Hugo. Era una errata)*
+
 ## 003 · Presupuesto y licencia (03/11/2026)
 - Decisión: la tarifa de Steam (100 $) sale del presupuesto del equipo (100 €); la licencia comercial de GameMaker Pro (≈ 100 $, a confirmar) se cubre con 20 € por integrante antes de publicar.
 - Por qué: hasta publicar basta la versión gratuita (uso no comercial), así que el gasto se retrasa hasta tener un juego que merezca la pena.
