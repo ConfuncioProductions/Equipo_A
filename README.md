@@ -20,7 +20,7 @@ La 0.1 son cuatro proyectos de GameMaker independientes, uno por sala, cada uno 
 
 Si abres el de la sala principal con GameMaker 2026, el programa lo convertirá a su versión: trabaja sobre una copia o avisa antes de subir cambios.
 
-Controles: flechas del teclado para mover [en la cocina también WASD; confirmar las teclas de la sala principal].
+Controles: flechas del teclado para mover. En la cocina también se acepta WASD.
 
 No necesita claves ni servidor (ver .env.example).
 
