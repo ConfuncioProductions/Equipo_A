@@ -9,9 +9,9 @@ Cuatro proyectos de GameMaker independientes, uno por sala de la casa (bibliotec
 Todo lo demás (examinar objetos, diálogos, puzles, diario de pistas, guardado, unir las salas y ejecutable) son **extras a futuro**: no se prometen ni tienen fecha.
 
 ## La persona de la demo
-Gabriel, tal como se indica en la preuba de la demo, es la persona que ha probado la versión actual del juego.
+Maika y Deisy, tal como se indica en las pruebas de la demo, son las personas que han probado la versión actual del juego.
 ## El recorrido (lo que se verá en vivo)
-1. Gabriel abre el proyecto de la biblioteca en GameMaker y pulsa F5: aparece el personaje de prueba.
+1. Maika/Deisy abre el proyecto de la biblioteca en GameMaker y pulsa F5: aparece el personaje de prueba.
 2. Se mueve con el teclado por la sala y choca con muebles y paredes sin atravesarlos (colliders).
 3. Se repite lo mismo en la cocina, el despacho y la sala principal, cada una desde su proyecto (una por minuto aproximadamente).
 4. Se explica en voz alta qué es de prueba y qué queda para más adelante.
@@ -37,4 +37,4 @@ Si falla el ordenador de la demo: segundo portátil con el repositorio clonado y
 - Copias para no perder dinero: ≈ 29.
 
 ## Lo siguiente
-Primer paso del siguiente sprint, a confirmar por el equipo: unir las cuatro salas en un único juego, porque es lo que permite recorrer la casa de una sala a otra. Después, unificar el movimiento y los nombres entre salas, colocar los objetos ya creados e implementar el guardado de estado del juego.
+Primer paso del siguiente sprint, a confirmar por el equipo: unir las cuatro salas en un único juego, porque es lo que permite recorrer la casa de una sala a otra. Después, unificar el movimiento y los nombres entre salas y colocar los objetos ya creados.
