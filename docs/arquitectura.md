@@ -21,7 +21,7 @@ Cada sala es un proyecto de GameMaker independiente, en la carpeta de su respons
 
 ### Cocina
 - **Sala `rm_cocina`:** `obj_player` (se mueve con flechas o WASD y choca con `obj_prop`), `obj_taula`, `obj_prestatges`, `obj_modul_vert`, `obj_isla`, `obj_fogons`, `obj_interact_teclat` y `obj_interact_caixo`.
-- **Otras salas del proyecto:** `rm_puzle1` (primer puzle, organizar cubiertos en sus huecos: `obj_puzle_manager`, `obj_cutlery`, `obj_slot_*`), `rm_codi` (teclado de código: `obj_codepad`, `obj_codi_window`) y `rm_pista_modul` (ventana de pista: `obj_hint_window`, `obj_hint_modul`).
+- **Otras salas del proyecto:** `rm_puzle1` (primer puzle, organizar cubiertos en sus huecos: `obj_puzle_manager`, `obj_cutlery`, `obj_slot_*`, `obj_bg_organitzador`, `obj_bg_silueta`), `rm_codi` (teclado de código: `obj_codepad`, `obj_codi_window`) y `rm_pista_modul` (ventana de pista: `obj_hint_window`, `obj_hint_modul`).
 - **Datos:** nada se guarda en disco; el progreso del primer puzle vive en una variable global durante la partida.
 
 ### Despacho
@@ -29,6 +29,7 @@ Cada sala es un proyecto de GameMaker independiente, en la carpeta de su respons
 - **Scripts:** `colisiones`, `interaccion` (detecta el mueble más cercano), `muebles`, `config`, `profundidad` y `estado`.
 - **Interacción:** al examinar un mueble solo se escribe su nombre en la consola de depuración; la salida muestra un mensaje de que el salón está en obras. `obj_estado` y el script `estado` son una dinámica de prueba con dos estados del protagonista, hecha para familiarizarse con GameMaker y reutilizable más adelante; no forma parte de lo prometido en la 0.1.
 - **En la carpeta `Salva/Nivel_Despacho/`** hay además `Despacho_Prototipo_v1` y una copia de seguridad del 03/12/2026: versiones anteriores del mismo nivel. La vigente es `Despacho_prototipo_v2`.
+- Objetos de arte de Iván, creados y sin colocar: obj_ivan_*. Muebles: obj_mueble_* (en la sala están colocados estatua, chimenea y estantería).
 
 ### Sala principal
 - **Salas `Room1` y `RoomTest`:** `obj_player`, `obj_camera`, `obj_pared_colision`, `obj_pared_superior_colision`, `obj_mesa_salon`, `obj_sofa_*`, velas, `obj_nota1`, `obj_llave`, `obj_puerta` y `obj_espejo`; `obj_puerta` cambia entre `Room1` y `RoomTest`.
