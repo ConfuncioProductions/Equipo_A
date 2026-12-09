@@ -1,5 +1,5 @@
 // Mide la distancia desde el borde de la caja de colisión del objeto hasta el jugador
-var _distancia = distance_to_object(Tester);
+var _distancia = distance_to_object(obj_jugador);
 
 // Si el jugador está a menos de 32 píxeles de cualquier borde del objeto
 if (_distancia < 32) {

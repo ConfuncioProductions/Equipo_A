@@ -1,6 +1,6 @@
 // Si la puerta está cerrada y el jugador está cerca
 if (!abierta) {
-    var _distancia = distance_to_object(Tester);
+    var _distancia = distance_to_object(obj_jugador);
     
     if (_distancia < 32 && keyboard_check_pressed(ord("E"))) {
         // Evitar abrir múltiples ventanas si ya hay una abierta
