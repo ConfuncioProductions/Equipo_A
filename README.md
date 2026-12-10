@@ -1,6 +1,6 @@
-# Equipo A — ficha v1 (actualizada el 5 dic 2026)
+# Equipo A — ficha v2 (actualizada el 9 dic 2026)
 
-> Un juego de resolver puzles en 2D y pixel art para PC, hecho en GameMaker: una persona va resolviendo puzles, se encuentra con distintos misterios y acaba descubriendo la verdad de lo que ha pasado y por qué está en la casa. Estado: versión 0.1 = cuatro proyectos de GameMaker, uno por sala de la casa, cada uno con movimiento y colliders.
+> Un juego de resolver puzles en 2D y pixel art para PC, hecho en GameMaker: una persona va resolviendo puzles, se encuentra con distintos misterios y acaba descubriendo la verdad de lo que ha pasado y por qué está en la casa. Estado: versión 0.1 = cuatro proyectos de GameMaker, uno por sala de la casa, cada uno con movimiento y colliders (la biblioteca, además, guarda la partida).
 
 **Equipo:** Salva Llácer Ivars (producto) · Iván Gómez Navarro (pixel art) · Borja Albert Bataller (calidad) · Hugo Signes Sisternes (sistemas de juego) · Al Hayy Castellá García (lead técnico). Detalle y reparto de salas en docs/equipo.md.
 
@@ -20,7 +20,7 @@ La 0.1 son cuatro proyectos de GameMaker independientes, uno por sala, cada uno 
 
 Si abres el de la sala principal con GameMaker 2026, el programa lo convertirá a su versión: trabaja sobre una copia o avisa antes de subir cambios.
 
-Controles: flechas del teclado para mover. En la cocina también se acepta WASD.
+Controles: flechas del teclado para mover. En la cocina también se acepta WASD. En la biblioteca, ESC guarda la partida y cierra el juego.
 
 No necesita claves ni servidor (ver .env.example).
 
@@ -28,7 +28,7 @@ No necesita claves ni servidor (ver .env.example).
 
 A quien le gustan los juegos de puzles con misterio y estética pixel art le cuesta encontrar uno pequeño y claro, donde la historia se vaya descubriendo al resolver los puzles y no a base de largas explicaciones. Cuando termina los pocos que conoce del género, se queda sin algo que jugar.
 
-Comprobado con entrevistas: El fichero docs/entrevistas/entrevista.md es una entrevista al propio equipo sobre el proyecto. Hay dos pruebas con personas externas al curso registradas en docs/entrevistas/prueba-01.md y docs/entrevistas/prueba2-0.1.md.
+Comprobado con jugadores: dos personas ajenas al curso probaron la 0.1 el 07/12/2026 y quedan registradas en docs/entrevistas/prueba-0.1.md (Maika) y docs/entrevistas/prueba2-0.1.md (Deisy). El fichero docs/entrevistas/entrevista.md es una entrevista al propio equipo sobre el proyecto.
 
 ## Para quién
 
@@ -56,7 +56,7 @@ Un juego para PC, hecho en GameMaker, que transcurre en una casa de **4 salas**:
 2. **Examinar objetos de la sala y leer su texto.**
 3. **Resolver un puzle para avanzar a otra parte de la casa.**
 
-**Qué incluye la versión 0.1:** los cuatro proyectos, uno por sala, cada uno con un personaje de prueba, gráficos provisionales, movimiento y colliders: es la función 1. Las funciones 2 y 3 son el objetivo del producto, pero **no se prometen en esta versión**: existen pruebas sueltas en algunas salas (funciones y dinámicas para familiarizarse con GameMaker y adaptarlas más adelante) y no hay un puzle de la historia que las conecte. Estado detallado en docs/demo.md.
+**Qué incluye la versión 0.1:** los cuatro proyectos, uno por sala, cada uno con un personaje de prueba, gráficos provisionales, movimiento y colliders: es la función 1. La biblioteca, además, guarda la partida al salir (sala, posición del personaje y estado de la puerta) y la recupera al volver a abrirla (decisión 010). Las funciones 2 y 3 son el objetivo del producto, pero **no se prometen en esta versión**: existen pruebas sueltas en algunas salas (funciones y dinámicas para familiarizarse con GameMaker y adaptarlas más adelante) y no hay un puzle de la historia que las conecte. Estado detallado en docs/demo.md.
 
 **Lo que NO hacemos todavía:** unir las salas en un único juego y generar un ejecutable de Windows (decisión 009).
 
@@ -75,7 +75,14 @@ Un juego para PC, hecho en GameMaker, que transcurre en una casa de **4 salas**:
 - Recortamos el alcance a **un solo nivel** (la casa, con 4 salas) y **un único final**; La 0.1 promete solo lo que ya funciona.
 - Hemos afinado las cuentas: la v0 solo contaba los 100 € de Steam y ahora incluimos la licencia comercial de GameMaker, lo que sube el punto de equilibrio de 15 a 29 copias.
 - Del plan de cinco estancias que se contó en la entrevista pasamos a **4 salas** (principal, cocina, biblioteca y despacho), cada una en su propio proyecto. Decisiones 005 y 009.
-- Las entrevistas con jugadores validarán el precio y el juego; lo que digan se anotará aquí en la v2.
+- Tras las dos pruebas con jugadores del 07/12 (ver «Qué hemos aprendido de las pruebas»), no cambia el alcance ni el modelo de ingresos.
+
+## Qué hemos aprendido de las pruebas (ficha v2)
+
+- **Qué hicieron:** dos personas ajenas al curso (25 y 19 años, aficionadas a los juegos de misterio y de pixel art) recorrieron las cuatro salas de la 0.1 y probaron el movimiento y los colliders de cada una.
+- **Qué dijeron:** ambas valoraron el pixel art y las colisiones, y no tuvieron problemas con el movimiento. Se confundieron un poco con el puzle de la cocina, que es de prueba y está incompleto.
+- **Predisposición a pagar:** las dos muestran una gran predisposición a pagar por un juego así.
+- **Qué cambia por ello:** nada en el alcance, porque la 0.1 solo busca evaluar el movimiento, y nada en el modelo de ingresos. Las pruebas no registran una opinión sobre el precio, así que los 9,99 € siguen siendo un supuesto por contrastar.
 
 ## El mayor riesgo
 
