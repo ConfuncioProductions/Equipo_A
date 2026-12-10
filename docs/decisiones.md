@@ -30,7 +30,7 @@ Una decisión por bloque, con fecha. No se borran: si cambiamos de idea, se aña
 ## 005 · Alcance de la 0.1: lo que ya funciona (01/12/2026)
 - Decisión: lo prometido en la 0.1 es lo que hay funcionando hoy: personaje de prueba con movimiento básico, restricciones de movimiento con colliders y gráficos provisionales. Es el máximo que se esperaba en este sprint. Lo que no está colocado en la sala no se considera implementado.
 - La casa tiene 4 salas (principal, cocina, biblioteca y despacho), cada una desarrollada por una persona en su propio proyecto de GameMaker. Iván hace solo el pixel art. Pasamos de las cinco estancias de la entrevista a cuatro.
-- Extras sin compromiso ni fecha: interacciones con objetos (estatua, diálogo, puerta con código; existen como objetos pero no están colocados en la sala), cambio fantasma/vivo (descartado el 02/12: decisión 007), puzles de la historia y guardado. Unir las salas en un proyecto común dejó de ser un extra (decisión 008) y volvió a serlo con la 009. Cada miembro los prueba a su manera y no hay consenso; se incluirán ahora, más adelante o nunca.
+- Extras sin compromiso ni fecha: interacciones con objetos (estatua, diálogo, puerta con código; existen como objetos pero no están colocados en la sala), cambio fantasma/vivo (descartado el 02/12: decisión 007), puzles de la historia y guardado. Unir las salas en un proyecto común dejó de ser un extra (decisión 008) y volvió a serlo con la 009. Cada miembro los prueba a su manera y no hay consenso; se incluirán ahora, más adelante o nunca. (El guardado de la biblioteca ya está implementado: decisión 010.)
 - Se simula: el personaje (uno de prueba en cada sala) y los gráficos que aún no están listos.
 - Por qué: prometer solo lo que existe evita enseñar el 14 algo que no funciona. Esto sustituye a la 004.
 
@@ -58,3 +58,9 @@ Una decisión por bloque, con fecha. No se borran: si cambiamos de idea, se aña
 - Por qué: el profesor indicó en clase el 04/12 que la demo puede enseñarse con los proyectos separados; no hace falta unirlos en un único ejecutable para esta entrega.
 - No cambia: el contenido prometido de la 0.1 sigue siendo el de la 005 (personaje de prueba, movimiento, colliders y gráficos provisionales en cada sala). Cada sala conserva su código y sus nombres.
 - Lo siguiente: cuando se decida unirlas, se anotará como una decisión nueva (propuesta de reglas en docs/convenciones.md).
+
+## 010 · El guardado de la biblioteca entra en la 0.1 (09/12/2026)
+- Sustituye a: la parte de la 005 y de la 009 que dejaba el guardado como extra.
+- Decisión: la sala de la biblioteca guarda la partida al salir (con ESC o al cerrar el juego): sala, posición del personaje y estado de la puerta, en el fichero `guardado.json`, y la recupera al volver a abrirla. Solo la biblioteca guarda; las demás salas no guardan nada y no lo prometen.
+- Por qué: está implementado en el proyecto de la biblioteca y permite comprobar en la demo que el progreso sigue ahí tras cerrar y reabrir.
+- No cambia: el resto de la 005 y la 009. La estatua y la puerta con código siguen sin colocarse en la sala, así que el estado de la puerta se guarda pero todavía no tiene efecto visible.
