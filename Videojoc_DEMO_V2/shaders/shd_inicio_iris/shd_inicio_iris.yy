@@ -1,0 +1,12 @@
+{
+  "$GMShader":"",
+  "%Name":"shd_inicio_iris",
+  "name":"shd_inicio_iris",
+  "parent":{
+    "name":"Shaders",
+    "path":"folders/Shaders.yy",
+  },
+  "resourceType":"GMShader",
+  "resourceVersion":"2.0",
+  "type":1,
+}
