@@ -14,7 +14,7 @@ Una persona aficionada a los juegos de puzles y misterio en pixel art, como Maik
 2. Con las flechas, el personaje se mueve por el salón y choca con la mesa, los asientos, las plantas y las paredes sin atravesarlos.
 3. Sale por la puerta de arriba al pasillo y entra por la de arriba a la izquierda (cocina): se comprueban las colisiones con la isla, los fogones y los taburetes. Vuelve al pasillo por la puerta de abajo.
 4. Entra por la puerta de arriba a la derecha (biblioteca): colisiones con estanterías, mesa y estatua.
-5. En la puerta de arriba, entre las dos lámparas, pulsa E y escribe 7315 (código provisional, que se deduce de las pistas de los objetos que muestran el aviso E; si hace falta, se dice en voz alta): la puerta se abre. Con otro código responde que es incorrecto. Entra en el despacho y comprueba sus colisiones.
+5. En la puerta de arriba, entre las dos lámparas, pulsa E y escribe 7315 (código provisional, que se deduce de las pistas de los objetos que muestran el aviso E): la puerta se abre. Con otro código responde que es incorrecto. Entra en el despacho y comprueba sus colisiones.
 6. Pulsa ESC (guarda y cierra) y vuelve a ejecutar: el personaje reaparece en la misma sala y posición y la puerta sigue abierta. F9 borra la partida y empieza otra.
 7. Iván enseña el arte (los sprites son suyos) y se explica en voz alta qué es auxiliar y qué falta, con la tabla de abajo.
 
