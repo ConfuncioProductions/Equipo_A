@@ -2,7 +2,7 @@
 Actualizado el 12/12/2026.
 
 ## En vigor: el juego unido sigue las reglas de la biblioteca (decisión 011)
-El juego `Juego/Casa_EquipoA` usa los nombres, las reglas y los métodos de la biblioteca (`Al_Hayy/Biblioteca_AH`), para que el lead técnico pueda entender y modificar a mano cualquier sala:
+El juego `Videojoc_DEMO_V2/Casa_EquipoA` usa los nombres, las reglas y los métodos de la biblioteca (`Al_Hayy/Biblioteca_AH`), para que el lead técnico pueda entender y modificar a mano cualquier sala:
 - **Nombres:** los de la biblioteca (`obj_jugador`, `obj_colision`, `obj_puerta`, `obj_dialogo`, `obj_control_guardado`, `Estatua`, `Mesa_O`, `Planta_O`, `Estanteria`, `Lampara`, `FontEspMiau`). Los objetos nuevos siguen su estilo: salidas `obj_salida_<destino>` y muebles con sufijo `_O`. Las salas se llaman `Salon`, `Pasillo`, `Cocina`, `Biblioteca` y `Despacho`.
 - **Movimiento:** flechas, 2 px por paso, sin normalizar la diagonal.
 - **Colisiones:** un evento de colisión por cada obstáculo en `obj_jugador`, con el mismo código en todos (vuelve a la posición anterior y prueba a avanzar solo en X o solo en Y). Las paredes son `obj_colision` con el sprite `collider` escalado.
