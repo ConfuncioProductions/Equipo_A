@@ -1,49 +1,10 @@
 # Arquitectura — Equipo A
-Actualizado el 12/12/2026
+Actualizado el 09/12/2026
 
-Juego de PC en GameMaker (GML). No hay servidor ni base de datos. Este documento describe lo que hay hoy en el repositorio y, aparte, ideas de futuro sin compromiso. Los nombres salen del editor de GameMaker (listado de `Juego/Casa_EquipoA` a 12/12/2026).
+Juego de PC en GameMaker (GML). No hay servidor ni base de datos. Este documento describe lo que hay hoy en el repositorio y, aparte, ideas de futuro sin compromiso. Los nombres salen del editor de GameMaker (listado de cada proyecto a 09/12/2026).
 
-## 1. El juego unido: `Juego/Casa_EquipoA/Casa_EquipoA.yyp` (GameMaker 2026.0.0.16)
-Es la versión 0.1 que se enseña en la demo (decisión 011). Sin scripts: igual que la biblioteca, la lógica está en los eventos de los objetos. Todas las salas miden 672 × 384 px y se ven ampliadas ×2.
-
-### Salas y conexiones
-| Sala | Objetos colocados (además de `obj_jugador` y de los `obj_colision` de las paredes) | Salidas |
-|---|---|---|
-| `Salon` (sala inicial) | `obj_control_guardado`, `Mesa_O`, `LibroA_O`, `Asiento_O`, `Taburete_O` (2), `Lampara` (2), `Planta_O` | `obj_salida_pasillo` → `Pasillo` |
-| `Pasillo` | `Lampara` (2), `Planta_O`, `Estatua`, `Taburete_O` (2) | `obj_salida_salon` → `Salon`; `obj_salida_cocina` → `Cocina`; `obj_salida_biblioteca` → `Biblioteca` |
-| `Cocina` | `Fogones_O`, `Prestatges_O`, `Isla_O`, `MesaCocina_O`, `Taburete_O` (2), `Planta_O`, `Lampara` | `obj_salida_pasillo` → `Pasillo` |
-| `Biblioteca` | `Estanteria` (2), `Mesa_O`, `LibroPil_O`, `LibroA_O`, `Libro_O`, `Estatua`, `Planta_O`, `Lampara` (2), `obj_puerta` | `obj_salida_pasillo` → `Pasillo`; `obj_salida_despacho` → `Despacho` (detrás de `obj_puerta`) |
-| `Despacho` | `Estatua`, `Estanteria` (2), `Asiento_O`, `Mesa_O`, `LibroA_O`, `LibroPil_O`, `Lampara` (2), `Planta_O`, `Taburete_O` | `obj_salida_biblioteca` → `Biblioteca` |
-
-El orden de las salas en el proyecto es `Salon`, `Pasillo`, `Cocina`, `Biblioteca`, `Despacho`. El destino y el punto de aparición de cada salida están en `datafiles/mundo.json`, con la clave `Sala.objeto_de_salida` (por ejemplo `Salon.obj_salida_pasillo`).
-
-### Objetos (26)
-- **Los de la biblioteca, con sus mismos nombres:** `obj_jugador`, `obj_colision`, `obj_puerta` (hija de `obj_colision`), `obj_dialogo` y `obj_control_guardado`.
-- **Salidas entre salas:** `obj_salida` (padre) y sus hijos `obj_salida_pasillo`, `obj_salida_salon`, `obj_salida_cocina`, `obj_salida_biblioteca` y `obj_salida_despacho`.
-- **Muebles y objetos:** `obj_examinable` (padre) y sus hijos `Mesa_O`, `Planta_O`, `Estatua`, `Estanteria`, `Lampara`, `Asiento_O`, `Taburete_O`, `Fogones_O`, `Isla_O`, `Prestatges_O`, `MesaCocina_O`, `Libro_O`, `LibroA_O` y `LibroPil_O`.
-
-### Cómo funciona (las reglas son las de la biblioteca)
-- **Movimiento:** `obj_jugador` se mueve con las flechas a 2 px por paso. Como extras, cambia de sprite según la dirección, se anima solo al caminar, se ordena por altura (`depth = -bbox_bottom`) y se queda quieto mientras hay un cuadro de texto abierto.
-- **Colisiones:** `obj_jugador` tiene un evento de colisión por cada obstáculo (`obj_colision`, `Mesa_O`, `Planta_O`, `Estatua`, `Estanteria`, `Lampara`, `Asiento_O`, `Taburete_O`, `Fogones_O`, `Isla_O`, `Prestatges_O`, `MesaCocina_O`), con el mismo código que la biblioteca: vuelve a la posición anterior y prueba a avanzar solo en X o solo en Y. Las paredes son `obj_colision` con el sprite `collider` (invisible) escalado.
-- **Salidas:** `obj_jugador` tiene un evento de colisión con `obj_salida`: busca en `mundo.json` el destino de esa salida en la sala actual, guarda el punto de aparición y cambia de sala.
-- **Examinar:** `obj_examinable` es el padre de todos los muebles. A menos de 32 px y con E (a menos de 48 px en los libros), abre un `obj_dialogo` con el texto de `textos.json` cuya clave es `Sala.objeto` (por ejemplo `Biblioteca.Estatua`); si no hay clave, no pasa nada. Lo examinado se anota en `global.pistas`.
-- **Diálogo:** `obj_dialogo` dibuja la caja según el tamaño de la GUI y se cierra con Enter o espacio.
-- **Puzle:** `obj_puerta` (biblioteca) pide el código con `get_string_async` y lo compara con el de `mundo.json`; si es correcto se destruye y `global.puerta_abierta` pasa a verdadero. Los cuatro sellos están en `Salon.LibroA_O`, `Pasillo.Planta_O`, `Cocina.Taburete_O` y `Biblioteca.Estatua` (lista `pistas` de `mundo.json`).
-- **Guardado:** `obj_control_guardado` es persistente y vive en `Salon`. Escribe `guardado.json` (sala, posición, puerta abierta y pistas) con ESC o al cerrar el juego, y lo recupera una sola vez al arrancar. F9 lo borra. El fichero se crea en la carpeta de datos del juego y no se sube al repositorio.
-
-### Datos (ficheros incluidos del proyecto, en `datafiles/`)
-- `textos.json`: el cuadro de bienvenida, los mensajes de la puerta y el texto de cada objeto.
-- `mundo.json`: el código de la puerta, las cuatro pistas y las salidas entre salas (destino y punto de aparición).
-
-### Sprites (27)
-- **De Iván (16):** `Suelo`, `Pared`, `Pared_COn`, `Ventana`, `Planta`, `EstatuaS`, `Antorcha`, `Libro`, `LibroA`, `LibroPil`, `Taburete`, `Asiento`, `Mesa`, `StantEsc`, `Alfombra` y `AlfombraLarga`. `Mesa`, `StantEsc` y las alfombras están compuestas con las piezas modulares de Iván, a tamaño de baldosa de 32 px.
-- **Auxiliares de la sala principal (6, de Hugo):** `Jugador_Abajo`, `Jugador_Arriba`, `Jugador_Izquierda` y `Jugador_Derecha` (personaje) y `PuertaCerrada` y `PuertaAbierta` (puerta).
-- **Auxiliares de la cocina (4, de Borja):** `Fogones`, `Isla`, `Prestatges` y `MesaCocina`, reescalados.
-- **De la biblioteca (1):** `collider`.
-- **Fuente:** `FontEspMiau`, la de la biblioteca.
-
-## 2. Proyectos de origen de cada sala
-Cada sala nació en un proyecto de su responsable, con su propio código y sus propios nombres. Siguen en el repositorio como origen del juego unido y no son la demo. Los nombres de esta sección salen del editor de cada proyecto a 09/12/2026.
+## 1. Cuatro proyectos, uno por sala
+Cada sala es un proyecto de GameMaker independiente, en la carpeta de su responsable, con su propio código y sus propios nombres (decisión 009). No existe un proyecto unido.
 
 | Sala | Responsable | Proyecto | GameMaker | Salas del proyecto |
 |---|---|---|---|---|
@@ -51,8 +12,6 @@ Cada sala nació en un proyecto de su responsable, con su propio código y sus p
 | Cocina | Borja | `Borja/NIVEL-COCINA/nivell_cuina/nivell_cuina.yyp` | 2026.0.0.16 | `rm_cocina`, `rm_puzle1`, `rm_codi`, `rm_pista_modul` |
 | Despacho | Salva | `Salva/Nivel_Despacho/Despacho_prototipo_v2/Despacho_Prototipo_v2.yyp` | 2026.0.0.16 | `Despacho` |
 | Sala principal | Hugo | `Hugo/Equipo_A/Equipo_A.yyp` | 2024.14.4.222 | `Room1`, `RoomTest` |
-
-`Videojoc_DEMO_V2/` (raíz del repositorio) es una fusión previa de estos cuatro proyectos: reúne sus salas y recursos sin conexión entre ellas y con los nombres de cada uno. Se conserva como referencia (decisión 011).
 
 ### Biblioteca (sala `Biblioteca`, sin scripts)
 - **Objetos del proyecto:** `obj_jugador`, `obj_colision`, `obj_control_guardado`, `Mesa_O`, `Planta_O`, `Estatua`, `obj_puerta`, `obj_dialogo`, `Estanteria` y `Lampara`.
@@ -84,7 +43,7 @@ Cada sala nació en un proyecto de su responsable, con su propio código y sus p
 
 *(Si alguien renombra un objeto o sala, se actualiza esta página en el mismo PR.)*
 
-## 3. Futuro (extra, sin compromiso ni fecha)
-Adaptar a las reglas de la biblioteca el puzle de cubiertos de la cocina y las pruebas de la sala principal (decisión 013), añadir un menú principal y escribir la historia completa del despacho. El diario de pistas y nuevas salas entran en la misma categoría.
+## 2. Futuro (extra, sin compromiso ni fecha)
+Unir las cuatro salas en un único juego con ejecutable de Windows, y normalizar nombres y movimiento con la propuesta de docs/convenciones.md. Los puzles de la historia, el diario de pistas y extender el guardado a las demás salas entran en la misma categoría.
 
-Este documento describe solo lo que hay en el repositorio; la parte 3 se reescribirá si algo de esto se llega a construir.
+Este documento describe solo lo que hay en el repositorio; la parte 2 se reescribirá si algo de esto se llega a construir.
