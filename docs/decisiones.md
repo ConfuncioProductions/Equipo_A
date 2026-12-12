@@ -72,7 +72,7 @@ Una decisión por bloque, con fecha. No se borran: si cambiamos de idea, se aña
 - Por qué: el juego se promete con sus salas y todas deben poder recorrerse desde el propio juego; con una sola base de código y los nombres de la biblioteca, la unificación que proponían la 006 y docs/convenciones.md queda resuelta.
 - No cambia: los proyectos de cada sala siguen en la carpeta de su responsable como origen. La fusión previa de los cuatro proyectos (`Videojoc_DEMO_V2` del PR #23, sin conexión entre salas) queda sustituida por este juego, que ocupa la misma carpeta, y se conserva solo en el historial de Git.
 
-## 012 · La 0.1 promete moverse por las salas, el guardado y una puerta con código provisional (12/12/2026)
+## 012 · La 0.1 promete moverse por las salas, el guardado y una puerta con código provisional (12/12/2026) — en parte sustituida por la 014 (12/12/2026)
 - Sustituye a: la parte de la 005 y de la 009 que dejaba el guardado y las puertas fuera de la 0.1, y la parte de la 010 que limitaba el guardado a la biblioteca.
 - Decisión: la 0.1 promete la función 1 del MVP: moverse y chocar con el entorno por las cinco salas. Además, `guardado.json` guarda en todo el juego la sala, la posición, la puerta abierta y lo examinado, y se recupera al reabrir; y la puerta de la biblioteca responde a un código provisional (1234) y da paso al despacho. Examinar objetos con E (textos de `datafiles/textos.json`) y los cuatro sellos con su contador existen como pruebas y no se prometen; el puzle definitivo no está decidido.
 - Por qué: es lo que funciona hoy y se puede enseñar en vivo; los textos y el puzle se rehacerán cuando haya consenso sobre ellos.
@@ -82,4 +82,12 @@ Una decisión por bloque, con fecha. No se borran: si cambiamos de idea, se aña
 - Decisión: quedan fuera de la 0.1 y no se prometen: un puzle definitivo (los sellos y su contador son una prueba); examinar objetos y leer su texto; las pantallas de prueba de la cocina (Borja); la introducción de despertar, el espejo, el inventario, el cambio de forma y la llave con puerta de la sala principal (Hugo); la dinámica de dos estados del despacho (Salva); y un menú principal.
 - Por qué: usan nombres y código distintos de los de la biblioteca o aún no están decididos, y cada uno necesita adaptarse sala a sala; la 0.1 se centra en un recorrido comprobable de punta a punta.
 - Dónde siguen: en los proyectos de origen de cada sala, descritos en docs/arquitectura.md.
-- Primer paso del siguiente sprint: que una persona ajena al equipo juegue el ejecutable y quede registrada en docs/entrevistas/; después, leer el código de la puerta de `datafiles/mundo.json` en lugar de tenerlo escrito en `obj_puerta`.
+- Primer paso del siguiente sprint: que una persona ajena al equipo y a su entorno cercano juegue el ejecutable y quede registrada en docs/entrevistas/.
+
+
+## 014 · El código de la puerta pasa a ser 7315 y el precio se contrasta (12/12/2026)
+- Sustituye a: la parte de la 012 que fijaba el código provisional de la puerta en 1234.
+- Decisión: el código de la puerta de la biblioteca (`datafiles/mundo.json`) pasa a ser 7315, el que forman las pistas repartidas por las salas. Sigue siendo provisional y no se promete como puzle (decisión 013).
+- Por qué: en la prueba unida del 12/12 las dos personas tuvieron que preguntar el código, porque las pistas daban 7-3-1-5 y la puerta aceptaba 1234. Con el código alineado volvieron a probarlo y lo dedujeron sin preguntar. En esa segunda prueba dijeron también que pagarían 9,99 € por el juego terminado.
+- No cambia: el alcance de la 0.1 (decisiones 012 y 013), el precio de partida de 9,99 € ni el punto de equilibrio de ≈ 29 copias.
+- Lo siguiente: repetir la prueba con alguien ajeno al equipo y a su entorno cercano.

@@ -4,7 +4,7 @@ Actualizado el 12/12/2026
 Juego de PC en GameMaker (GML). No hay servidor ni base de datos. Este documento describe lo que hay hoy en el repositorio y, aparte, ideas de futuro sin compromiso. Los nombres salen del editor de GameMaker (listado de `Videojoc_DEMO_V2/Casa_EquipoA` a 12/12/2026, rama `Al_Hayy`).
 
 ## 1. El juego unido: `Videojoc_DEMO_V2/Casa_EquipoA/Casa_EquipoA.yyp` (GameMaker 2026.0.0.16)
-Es la versión 0.1 que se enseña en la demo (decisión 011). Su ejecutable de Windows es `Casa_EquipoA.exe`, en la raíz del repositorio (instalador generado con GameMaker 2026.0.0.16 el 12/12/2026). Sin scripts: igual que la biblioteca, la lógica está en los eventos de los objetos. Todas las salas miden 672 × 384 px y se ven ampliadas ×2.
+Es la versión 0.1 que se enseña en la demo (decisión 011). Su ejecutable de Windows es `Casa_EquipoA.exe`, en la raíz del repositorio (instalador generado con GameMaker 2026.0.0.16 el 12/12/2026; se regenera si cambia el código del juego). Sin scripts: igual que la biblioteca, la lógica está en los eventos de los objetos. Todas las salas miden 672 × 384 px y se ven ampliadas ×2.
 
 ### Salas y conexiones
 | Sala | Objetos colocados (además de `obj_jugador` y de los `obj_colision` de las paredes) | Salidas |
@@ -28,12 +28,12 @@ El orden de las salas en el proyecto es `Salon`, `Pasillo`, `Cocina`, `Bibliotec
 - **Salidas:** `obj_jugador` tiene un evento de colisión con `obj_salida`: busca en `mundo.json` el destino de esa salida en la sala actual, guarda el punto de aparición y cambia de sala.
 - **Examinar (prueba, no prometida):** `obj_examinable` es el padre de todos los muebles. A menos de 32 px y con E (a menos de 48 px en los libros), abre un `obj_dialogo` con el texto de `textos.json` cuya clave es `Sala.objeto` (por ejemplo `Biblioteca.Estatua`); si no hay clave, no pasa nada. Lo examinado se anota en `global.pistas`.
 - **Diálogo:** `obj_dialogo` dibuja la caja según el tamaño de la GUI y se cierra con Enter o espacio.
-- **Puerta (prueba con código provisional):** `obj_puerta` (biblioteca) pide el código con `get_string_async` y lo compara con `codigo_correcto`, que vale `1234` y está escrito en su evento Create; si es correcto se destruye y `global.puerta_abierta` pasa a verdadero. Los cuatro sellos (`Salon.LibroA_O`, `Pasillo.Planta_O`, `Cocina.Taburete_O` y `Biblioteca.Estatua`, lista `pistas` de `mundo.json`) solo alimentan el contador «Sellos» de la pantalla y no condicionan la puerta: son una prueba, no un puzle definitivo.
+- **Puerta (prueba con código provisional):** `obj_puerta` (biblioteca) pide el código con `get_string_async` y lo compara con `codigo_correcto`, que toma de `datafiles/mundo.json` (campo `codigo`, hoy `7315`, provisional); si es correcto se destruye y `global.puerta_abierta` pasa a verdadero. Los cuatro sellos (`Salon.LibroA_O`, `Pasillo.Planta_O`, `Cocina.Taburete_O` y `Biblioteca.Estatua`, lista `pistas` de `mundo.json`) solo alimentan el contador «Sellos» de la pantalla y no condicionan la puerta: son una prueba, no un puzle definitivo. Sus textos dan las cifras 7, 3, 1 y 5, que forman el código provisional de la puerta.
 - **Guardado:** `obj_control_guardado` es persistente y vive en `Salon`. Escribe `guardado.json` (sala, posición, puerta abierta y pistas) con ESC o al cerrar el juego, y lo recupera una sola vez al arrancar. F9 lo borra. El fichero se crea en la carpeta de datos del juego y no se sube al repositorio.
 
 ### Datos (ficheros incluidos del proyecto, en `datafiles/`)
 - `textos.json`: el cuadro de bienvenida, los mensajes de la puerta y el texto de cada objeto.
-- `mundo.json`: las salidas entre salas (destino y punto de aparición) y la lista `pistas` que cuenta el contador «Sellos». Su campo `codigo` (7315) no se lee: el código de la puerta es el provisional de `obj_puerta`.
+- `mundo.json`: las salidas entre salas (destino y punto de aparición) y la lista `pistas` que cuenta el contador «Sellos» y el campo `codigo` de la puerta (provisional, `7315`).
 
 ### Sprites (28)
 - **De Iván (16):** `Suelo`, `Pared`, `Pared_COn`, `Ventana`, `Planta`, `EstatuaS`, `Antorcha`, `Libro`, `LibroA`, `LibroPil`, `Taburete`, `Asiento`, `Mesa`, `StantEsc`, `Alfombra` y `AlfombraLarga`. `Mesa`, `StantEsc` y las alfombras están compuestas con las piezas modulares de Iván, a tamaño de baldosa de 32 px.
@@ -84,6 +84,6 @@ Antes de este juego hubo una fusión previa de los cuatro proyectos, también ll
 *(Si alguien renombra un objeto o sala, se actualiza esta página en el mismo PR.)*
 
 ## 3. Futuro (extra, sin compromiso ni fecha)
-Leer el código de la puerta de `mundo.json`, definir un puzle definitivo, adaptar a las reglas de la biblioteca las pruebas de la cocina y de la sala principal (decisión 013), añadir un menú principal y escribir la historia completa del despacho. El diario de pistas y nuevas salas entran en la misma categoría.
+Definir un puzle definitivo, adaptar a las reglas de la biblioteca las pruebas de la cocina y de la sala principal (decisión 013), añadir un menú principal y escribir la historia completa del despacho. El diario de pistas y nuevas salas entran en la misma categoría.
 
 Este documento describe solo lo que hay en el repositorio; la parte 3 se reescribirá si algo de esto se llega a construir.

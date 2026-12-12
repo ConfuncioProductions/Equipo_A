@@ -7,7 +7,7 @@
 ## Cómo arrancar la versión 0.1
 La 0.1 es un único proyecto de GameMaker, `Videojoc_DEMO_V2/Casa_EquipoA/Casa_EquipoA.yyp` (decisión 011). Hay dos formas de probarla, ambas en Windows.
 
-**Con el ejecutable (sin abrir GameMaker):** descarga `Casa_EquipoA.exe` de la raíz de `main`. Es el instalador que genera GameMaker: ejecútalo, instala el juego y ábrelo. Versión 0.1 («Casa Equipo A - version 0.1»), generado el 12/12/2026 con GameMaker 2026.0.0.16 desde el proyecto de `main`.
+**Con el ejecutable (sin abrir GameMaker):** descarga `Casa_EquipoA.exe` de la raíz de `main`. Es el instalador que genera GameMaker: ejecútalo, instala el juego y ábrelo. Versión 0.1 («Casa Equipo A - version 0.1»), generado el 12/12/2026 con GameMaker 2026.0.0.16 a partir del proyecto de este repositorio.
 
 **Desde el código:**
 1. Instala GameMaker, versión **2026.0.0.16** (la gratuita basta para probar).
@@ -16,9 +16,9 @@ La 0.1 es un único proyecto de GameMaker, `Videojoc_DEMO_V2/Casa_EquipoA/Casa_E
 
 **Controles:** flechas para mover · E para examinar (el aviso E aparece junto a lo que tiene texto) · Enter para cerrar un cuadro de texto · ESC guarda y cierra el juego · F9 borra la partida y empieza otra.
 
-**Recorrido:** salón → pasillo → cocina y biblioteca; la biblioteca tiene una segunda salida, con una puerta que responde a un código provisional (1234), al despacho. El paso a paso está en docs/demo.md.
+**Recorrido:** salón → pasillo → cocina y biblioteca; la biblioteca tiene una segunda salida, con una puerta que responde a un código provisional (7315), al despacho. El paso a paso está en docs/demo.md.
 
-**Datos:** los textos y las salidas entre salas no están en el código sino en `Videojoc_DEMO_V2/Casa_EquipoA/datafiles/` (`textos.json` y `mundo.json`). El código provisional de la puerta (1234) está escrito en el objeto `obj_puerta`. La partida se guarda en `guardado.json`, en la carpeta de datos del juego, y no se sube al repositorio. No necesita claves ni servidor (ver .env.example).
+**Datos:** los textos y las salidas entre salas no están en el código sino en `Videojoc_DEMO_V2/Casa_EquipoA/datafiles/` (`textos.json` y `mundo.json`). El código provisional de la puerta (7315) está en `mundo.json` y se deduce de las pistas provisionales repartidas por las salas. La partida se guarda en `guardado.json`, en la carpeta de datos del juego, y no se sube al repositorio. No necesita claves ni servidor (ver .env.example).
 
 **Ejecutable de Windows:** `Casa_EquipoA.exe`, en la raíz de `main`, se genera con GameMaker (menú Build → Create Executable) y se reparte para jugar sin abrir el editor. Si cambia el código del juego, se vuelve a generar y se actualiza aquí la fecha.
 
@@ -38,7 +38,7 @@ Los sprites del juego unido son los de Iván (`Ivan/Sprites/`); el personaje y l
 
 A quien le gustan los juegos de puzles con misterio y estética pixel art le cuesta encontrar uno pequeño y claro, donde la historia se vaya descubriendo al resolver los puzles y no a base de largas explicaciones. Cuando termina los pocos que conoce del género, se queda sin algo que jugar.
 
-Comprobado con jugadores: dos personas ajenas al curso probaron la 0.1 el 07/12/2026 y quedan registradas en docs/entrevistas/prueba-0.1.md (Maika) y docs/entrevistas/prueba2-0.1.md (Deisy). El fichero docs/entrevistas/entrevista.md es una entrevista al propio equipo sobre el proyecto.
+Comprobado con jugadores: dos personas ajenas al curso probaron la 0.1 el 07/12/2026 (versión de proyectos separados) y volvieron a probar la versión unida con su ejecutable el 12/12/2026. Los registros están en docs/entrevistas/: prueba-0.1.md y prueba2-0.1.md (07/12), y prueba-unida-1.md (Maika) y prueba-unida-2.md (Deisy) (12/12). El fichero docs/entrevistas/entrevista.md es una entrevista al propio equipo sobre el proyecto.
 
 ## Para quién
 
@@ -70,7 +70,7 @@ Un juego para PC, hecho en GameMaker, que transcurre en una casa de **4 salas** 
 
 1. **Moverse por las salas 2D de la casa y chocar con el entorno:** hecho. Cinco salas conectadas, con el movimiento y las colisiones de la biblioteca, sprites de Iván y, donde faltan, auxiliares de cada sala.
 2. **Examinar objetos de la sala y leer su texto:** no se promete en esta versión. Hay una prueba suelta: con E junto a algunos muebles se abre un cuadro con un texto de ambientación provisional (`textos.json`).
-3. **Resolver un puzle para avanzar a otra parte de la casa:** no se promete en esta versión. Hay una prueba suelta: la puerta de la biblioteca responde a un código provisional (1234) y da paso al despacho, que solo tiene texto provisional. No hay puzle definitivo.
+3. **Resolver un puzle para avanzar a otra parte de la casa:** no se promete en esta versión. Hay una prueba suelta: la puerta de la biblioteca responde a un código provisional (7315) y da paso al despacho, que solo tiene texto provisional. No hay puzle definitivo.
 
 Además, la partida se guarda al salir (sala, posición, puerta abierta y lo examinado) y se recupera al volver a abrir el juego.
 
@@ -78,7 +78,7 @@ Además, la partida se guarda al salir (sala, posición, puerta abierta y lo exa
 
 ## Modelo de ingresos
 
-- **Quién paga, por qué y cuánto:** el jugador compra el juego una vez en Steam, porque quiere un misterio en pixel art que descubrir resolviendo puzles. Precio de partida: **9,99 €**, que contrastaremos en las entrevistas.
+- **Quién paga, por qué y cuánto:** el jugador compra el juego una vez en Steam, porque quiere un misterio en pixel art que descubrir resolviendo puzles. Precio de partida: **9,99 €**; las dos personas que probaron la versión unida dijeron que lo pagarían cuando el juego esté terminado (ver «Qué hemos aprendido de las pruebas»).
 - **Coste al mes:** servidor 0 € (juego de PC, sin servidor) + dominio 0 € + IA/APIs 0 € + otros 0 € = **0 €/mes**.
 - **Costes de pago único:** tarifa de Steam de **100 $** por juego (≈ 100 €; se recupera cuando el juego llega a 1.000 $ de ingresos brutos en Steam) + licencia comercial **GameMaker Pro**, de pago único (**≈ 100 $** según el precio anunciado en 2023; a confirmar en gamemaker.io antes de comprar) = **≈ 200 €** en total. Hasta publicar desarrollamos con la versión gratuita (uso no comercial).
 - **Presupuesto:** el equipo dispone de 100 €, que cubren la tarifa de Steam. Para la licencia de GameMaker Pro cada integrante aportará 20 € (5 × 20 € = 100 €) antes de publicar.
@@ -96,11 +96,12 @@ Además, la partida se guarda al salir (sala, posición, puerta abierta y lo exa
 
 ## Qué hemos aprendido de las pruebas (ficha v2)
 
-- **Qué hicieron:** dos personas ajenas al curso (25 y 19 años, aficionadas a los juegos de misterio y de pixel art) recorrieron las cuatro salas de la versión de entonces, de proyectos separados, y probaron el movimiento y los colliders de cada una. Todavía no ha jugado nadie de fuera la versión unida.
-- **Qué dijeron:** ambas valoraron el pixel art y las colisiones, y no tuvieron problemas con el movimiento. Se confundieron un poco con la pantalla de prueba de la cocina, que estaba incompleta.
-- **Predisposición a pagar:** las dos muestran una gran predisposición a pagar por un juego así.
-- **Qué cambia por ello:** nada en el modelo de ingresos; en el producto, el siguiente paso es que alguien de fuera juegue la versión unida sin que le digamos dónde pulsar. Las pruebas no registran una opinión sobre el precio, así que los 9,99 € siguen siendo un supuesto por contrastar.
+- **Qué hicieron:** dos personas ajenas al curso (25 y 19 años, aficionadas a los juegos de misterio y de pixel art) probaron primero, el 07/12, las cuatro salas de la versión de proyectos separados (movimiento y colisiones) y, el 12/12, la versión unida con su ejecutable: recorrieron desde el salón hasta el despacho y probaron las colisiones, los cambios de sala y el guardado.
+- **Dónde se atascaron:** el 07/12, con la pantalla de prueba de la cocina, que estaba incompleta. El 12/12, las dos tuvieron que preguntar el código para abrir la puerta del despacho, porque las pistas del juego y el código provisional no coincidían. Tras poner el código 7315 de acuerdo con las pistas, volvieron a probarlo y lo dedujeron sin preguntar.
+- **Qué dijeron:** el 12/12 valoraron la unión de las salas, los estilos finales de la mayoría de ellas y que el cambio entre salas sea rápido y agradable. En la segunda prueba dijeron que, aunque es un juego de prueba, tiene potencial.
+- **Predisposición a pagar:** las dos dijeron que, cuando el juego esté terminado, pagarían 9,99 € por él. Es la primera opinión de precio que recogemos y coincide con nuestro precio de partida; sigue siendo la de dos personas cercanas al equipo.
+- **Qué cambia por ello:** en el producto, el código de la puerta pasa a ser 7315 para que case con las pistas (decisión 014), con lo que se puede completar el recorrido sin ayuda. En el modelo de ingresos, el precio de partida de 9,99 € se mantiene y ahora tiene dos respuestas a favor; el punto de equilibrio sigue en ≈ 29 copias. Falta contrastarlo con alguien que no conozca al equipo.
 
 ## El mayor riesgo
 
-Que el juego unido falle fuera de nuestro portátil: el ejecutable existe, pero la 0.1 todavía no la ha jugado nadie de fuera del equipo, y el puzle definitivo está sin definir, y las pruebas de la cocina y de la sala principal, sin adaptar a las reglas de la biblioteca. Lo primero que haremos es que alguien ajeno al equipo juegue el ejecutable sin ayuda; lo anotaremos en docs/decisiones.md y en docs/entrevistas/.
+Que el juego unido falle en manos de alguien que no nos conoce: las dos personas que lo han probado son cercanas al equipo y ya habían visto versiones anteriores, el puzle definitivo está sin definir y las pruebas de la cocina y de la sala principal están sin adaptar a las reglas de la biblioteca. Lo primero que haremos es repetir la prueba con alguien ajeno al equipo y a su entorno cercano; lo anotaremos en docs/decisiones.md y en docs/entrevistas/.

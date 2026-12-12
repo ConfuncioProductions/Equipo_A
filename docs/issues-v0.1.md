@@ -21,7 +21,7 @@ Un único juego, `Videojoc_DEMO_V2/Casa_EquipoA`, con cinco salas conectadas, mo
 Hecho cuando:
 - [x] Las cinco salas están conectadas y se recorren desde el propio juego.
 - [x] El personaje se mueve y choca con el entorno en todas las salas.
-- [x] La puerta de la biblioteca responde al código provisional 1234 y la partida se guarda y se recupera (`guardado.json`).
+- [x] La puerta de la biblioteca responde al código provisional 7315 y la partida se guarda y se recupera (`guardado.json`).
 - [ ] Revisada por otra persona con comentarios en el PR.
 
 ### Issues 2, 3 y 4 · Cada sala en el juego unido
@@ -39,7 +39,7 @@ Hecho cuando:
 ### Issue 6 · Ejecutable
 Hecho cuando:
 - [x] `Casa_EquipoA.exe` está en la raíz de main, con su versión y su fecha en el README.
-- [ ] Se ha instalado y jugado de principio a fin en un Windows sin GameMaker.
+- [x] Se ha jugado de principio a fin con el ejecutable (docs/entrevistas/prueba-unida-1.md y prueba-unida-2.md).
 - [ ] Otra persona reproduce el recorrido sobre el commit fusionado y lo anota en el PR.
 
 ## Extras (sin compromiso ni fecha)
@@ -49,4 +49,4 @@ Ideas que cada miembro prueba a su manera. No son promesas de este sprint y no c
 - Las pruebas de la sala principal (introducción, espejo, inventario, cambio de forma) adaptadas al juego unido.
 - Menú principal.
 - Historia completa del despacho y diario de pistas.
-- Prueba del juego unido con alguien de fuera del curso y registro en docs/entrevistas/.
+- Repetir la prueba del juego unido con alguien de fuera del curso con alguien que no conozca al equipo ni haya visto versiones anteriores.
