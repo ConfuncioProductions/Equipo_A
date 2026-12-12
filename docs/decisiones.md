@@ -27,7 +27,7 @@ Una decisión por bloque, con fecha. No se borran: si cambiamos de idea, se aña
 - Lo revisamos el jueves 3 de diciembre: lo que no esté en marcha, se recorta.
 - Nota del 01/12: la versión inicial de esta decisión decía «la 0.1 es una sala»; era un error y se corrigió. El alcance detallado está en la 005.
 
-## 005 · Alcance de la 0.1: lo que ya funciona (01/12/2026)
+## 005 · Alcance de la 0.1: lo que ya funciona (01/12/2026) — en parte sustituida por la 012 (12/12/2026)
 - Decisión: lo prometido en la 0.1 es lo que hay funcionando hoy: personaje de prueba con movimiento básico, restricciones de movimiento con colliders y gráficos provisionales. Es el máximo que se esperaba en este sprint. Lo que no está colocado en la sala no se considera implementado.
 - La casa tiene 4 salas (principal, cocina, biblioteca y despacho), cada una desarrollada por una persona en su propio proyecto de GameMaker. Iván hace solo el pixel art. Pasamos de las cinco estancias de la entrevista a cuatro.
 - Extras sin compromiso ni fecha: interacciones con objetos (estatua, diálogo, puerta con código; existen como objetos pero no están colocados en la sala), cambio fantasma/vivo (descartado el 02/12: decisión 007), puzles de la historia y guardado. Unir las salas en un proyecto común dejó de ser un extra (decisión 008) y volvió a serlo con la 009. Cada miembro los prueba a su manera y no hay consenso; se incluirán ahora, más adelante o nunca. (El guardado de la biblioteca ya está implementado: decisión 010.)
@@ -52,15 +52,34 @@ Una decisión por bloque, con fecha. No se borran: si cambiamos de idea, se aña
 - Por qué: el juego se promete con 4 salas, así que todas deben poder recorrerse desde el propio juego, y el ejecutable permite probarlo sin abrir GameMaker.
 - No cambia: cada sala conserva el código y los nombres de su responsable; normalizarlos (docs/convenciones.md) queda para un sprint posterior. Las interacciones con objetos, los puzles y el guardado siguen siendo extras sin fecha.
 
-## 009 · La 0.1 son 4 proyectos separados, sin unir ni ejecutable (05/12/2026)
+## 009 · La 0.1 son 4 proyectos separados, sin unir ni ejecutable (05/12/2026) — sustituida por la 011 (12/12/2026)
 - Sustituye a: la 008 (un único juego con las 4 salas unidas y ejecutable de Windows).
 - Decisión: la 0.1 se presenta como cuatro proyectos de GameMaker independientes, uno por sala (principal, cocina, biblioteca y despacho), cada uno en la carpeta de su responsable. Unir las salas en un único juego y generar un ejecutable de Windows dejan de prometerse en este sprint y pasan a extras sin fecha.
 - Por qué: el profesor indicó en clase el 04/12 que la demo puede enseñarse con los proyectos separados; no hace falta unirlos en un único ejecutable para esta entrega.
 - No cambia: el contenido prometido de la 0.1 sigue siendo el de la 005 (personaje de prueba, movimiento, colliders y gráficos provisionales en cada sala). Cada sala conserva su código y sus nombres.
 - Lo siguiente: cuando se decida unirlas, se anotará como una decisión nueva (propuesta de reglas en docs/convenciones.md).
 
-## 010 · El guardado de la biblioteca entra en la 0.1 (09/12/2026)
+## 010 · El guardado de la biblioteca entra en la 0.1 (09/12/2026) — en parte sustituida por la 012 (12/12/2026)
 - Sustituye a: la parte de la 005 y de la 009 que dejaba el guardado como extra.
 - Decisión: la sala de la biblioteca guarda la partida al salir (con ESC o al cerrar el juego): sala, posición del personaje y estado de la puerta, en el fichero `guardado.json`, y la recupera al volver a abrirla. Solo la biblioteca guarda; las demás salas no guardan nada y no lo prometen.
 - Por qué: está implementado en el proyecto de la biblioteca y permite comprobar en la demo que el progreso sigue ahí tras cerrar y reabrir.
 - No cambia: el resto de la 005 y la 009. La estatua y la puerta con código siguen sin colocarse en la sala, así que el estado de la puerta se guarda pero todavía no tiene efecto visible.
+
+## 011 · La 0.1 es un único juego con las salas conectadas (12/12/2026)
+- Sustituye a: la 009 (cuatro proyectos separados, sin unir ni ejecutable).
+- Decisión: la 0.1 se presenta como un único proyecto de GameMaker, `Juego/Casa_EquipoA/Casa_EquipoA.yyp`, con cinco salas conectadas: `Salon` (sala inicial) lleva a `Pasillo`; el pasillo lleva a `Cocina` y a `Biblioteca`; la biblioteca tiene una segunda salida, con puerta de código, que lleva a `Despacho`. El pasillo es una sala nueva que sirve de unión; la casa sigue siendo la de 4 salas principales. También se entrega un ejecutable de Windows generado desde main, con su versión y su fecha en el README.
+- Reglas del juego unido: movimiento, colisiones, nombres y métodos son los de la biblioteca (`obj_jugador`, `obj_colision`, un evento de colisión por cada obstáculo, `obj_dialogo`, `obj_puerta`, `obj_control_guardado`), para que el lead técnico pueda modificarlo a mano. Los sprites son los de Iván; donde Iván no tiene pieza se usan los auxiliares de cada sala (personaje y puerta de Hugo, muebles de cocina de Borja).
+- Por qué: el juego se promete con sus salas y todas deben poder recorrerse desde el propio juego; con una sola base de código y los nombres de la biblioteca, la unificación que proponían la 006 y docs/convenciones.md queda resuelta.
+- No cambia: los proyectos de cada sala siguen en la carpeta de su responsable como origen. `Videojoc_DEMO_V2` (fusión previa de los cuatro proyectos, sin conexión entre salas) se conserva como referencia y no es el proyecto de la demo.
+
+## 012 · La 0.1 promete examinar objetos, un puzle y el guardado de todo el juego (12/12/2026)
+- Sustituye a: la parte de la 005 y de la 009 que dejaba las funciones 2 y 3 fuera de la 0.1, y la parte de la 010 que limitaba el guardado a la biblioteca.
+- Decisión: la 0.1 promete las tres funciones del MVP. (1) Moverse y chocar con el entorno por las cinco salas. (2) Examinar objetos con la tecla E y leer su texto, que sale de `datafiles/textos.json`. (3) Resolver un puzle para avanzar: reunir los cuatro sellos repartidos por el salón, el pasillo, la cocina y la biblioteca y escribir su código de cuatro cifras en la puerta de la biblioteca que abre el despacho; el código está en `datafiles/mundo.json`. Además, `guardado.json` guarda en todo el juego la sala, la posición, la puerta abierta y las pistas examinadas, y se recupera al reabrir.
+- Por qué: con las salas unidas, el recorrido salón → despacho es un puzle completo y las funciones 2 y 3 se pueden enseñar en vivo; que los datos salgan de ficheros permite cambiarlos sin tocar el código.
+- No cambia: el concepto de la 007 (juego de resolver puzles, sin fantasma ni cambios de estado) ni el presupuesto.
+
+## 013 · Qué se deja fuera al unir las salas (12/12/2026)
+- Decisión: quedan fuera de la 0.1 y no se prometen: el puzle de cubiertos, el teclado de código y la ventana de pista de la cocina (Borja); la introducción de despertar, el espejo, el inventario, el cambio de forma y la llave con puerta de la sala principal (Hugo); la dinámica de dos estados del despacho (Salva); y un menú principal.
+- Por qué: usan nombres y código distintos de los de la biblioteca y cada uno necesita adaptarse sala a sala; la 0.1 se centra en un recorrido completo y comprobable de punta a punta.
+- Dónde siguen: en los proyectos de origen de cada sala, descritos en docs/arquitectura.md.
+- Primer paso del siguiente sprint: adaptar a las reglas de la biblioteca el puzle de cubiertos de la cocina (objetos hijos de `obj_examinable`, texto en `textos.json`) y colocarlo como segundo candado antes de la puerta del despacho.

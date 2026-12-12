@@ -1,5 +1,18 @@
-# Convenciones para unir las salas — Equipo A (propuesta de futuro)
-Propuesta del lead técnico, 01/12/2026 (revisada el 05/12/2026). **No es una norma vigente de la 0.1**: cada sala es un proyecto separado con su propio código y sus propios nombres (decisión 009). Si el equipo decide unirlas y normalizarlas, esta es la base y se anotará en docs/decisiones.md.
+# Convenciones — Equipo A
+Actualizado el 12/12/2026.
+
+## En vigor: el juego unido sigue las reglas de la biblioteca (decisión 011)
+El juego `Juego/Casa_EquipoA` usa los nombres, las reglas y los métodos de la biblioteca (`Al_Hayy/Biblioteca_AH`), para que el lead técnico pueda entender y modificar a mano cualquier sala:
+- **Nombres:** los de la biblioteca (`obj_jugador`, `obj_colision`, `obj_puerta`, `obj_dialogo`, `obj_control_guardado`, `Estatua`, `Mesa_O`, `Planta_O`, `Estanteria`, `Lampara`, `FontEspMiau`). Los objetos nuevos siguen su estilo: salidas `obj_salida_<destino>` y muebles con sufijo `_O`. Las salas se llaman `Salon`, `Pasillo`, `Cocina`, `Biblioteca` y `Despacho`.
+- **Movimiento:** flechas, 2 px por paso, sin normalizar la diagonal.
+- **Colisiones:** un evento de colisión por cada obstáculo en `obj_jugador`, con el mismo código en todos (vuelve a la posición anterior y prueba a avanzar solo en X o solo en Y). Las paredes son `obj_colision` con el sprite `collider` escalado.
+- **Interacción:** E a menos de 32 px de lo examinable. Los textos no están en el código, sino en `datafiles/textos.json`, con la clave `Sala.Objeto`.
+- **Diálogo:** `obj_dialogo`, dibujado según el tamaño de la GUI; se cierra con Enter o espacio.
+- **Guardado:** `guardado.json` en la carpeta de datos del juego (ESC guarda y sale; F9 lo borra), como en la biblioteca, ampliado a todas las salas. No se sube al repositorio.
+- **Si cambia un nombre:** se actualiza docs/arquitectura.md en el mismo PR.
+
+## Propuesta anterior (no está en vigor)
+Propuesta del lead técnico, 01/12/2026 (revisada el 05/12/2026), con prefijos `obj_`, `spr_` y `rm_`. **No se aplicó**: al unir las salas se prefirió conservar los nombres de la biblioteca (decisión 011). Se deja como referencia.
 
 ## Nombres de recursos
 Minúsculas, con guion bajo y un prefijo de tipo:

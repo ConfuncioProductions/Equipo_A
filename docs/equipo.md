@@ -1,5 +1,5 @@
 # Cómo trabajamos — Equipo A
-03/11/2026 · actualizado el 05/12/2026
+03/11/2026 · actualizado el 12/12/2026
 
 ## Roles
 - Salva Llácer Ivars · producto: qué se hace y en qué orden; habla con jugadores y recoge las entrevistas
@@ -18,7 +18,7 @@
 | Despacho | Salva | `Salva/Nivel_Despacho/` |
 | Sala principal | Hugo | `Hugo/Equipo_A/` |
 
-Cada responsable programa su sala en su propio proyecto de GameMaker, y los cuatro proyectos son los que se entregan y se presentan. No se unen en un único juego en esta entrega (decisión 009).
+Cada responsable programó su sala en su propio proyecto de GameMaker, que sigue en su carpeta como origen. Lo que se entrega y se presenta es el juego unido, `Juego/Casa_EquipoA/`, que mantiene Al Hayy (lead técnico) y toma los sprites de Iván y, donde faltan, los auxiliares de cada sala (decisión 011, que sustituye a la 009). El pasillo que une las salas es nuevo y no tiene responsable de sala.
 
 ## Reglas
 - Avisos por Discord (canal #equipo-a); las decisiones, en issues: lo que no está escrito no se decidió.
