@@ -1,0 +1,51 @@
+{
+  "codigo": "7315",
+  "pistas": [
+    "Salon.LibroA_O",
+    "Pasillo.Planta_O",
+    "Cocina.Taburete_O",
+    "Biblioteca.Estatua"
+  ],
+  "salidas": {
+    "Salon.obj_salida_pasillo": {
+      "destino": "Pasillo",
+      "x": 320,
+      "y": 296
+    },
+    "Pasillo.obj_salida_salon": {
+      "destino": "Salon",
+      "x": 320,
+      "y": 96
+    },
+    "Pasillo.obj_salida_cocina": {
+      "destino": "Cocina",
+      "x": 320,
+      "y": 296
+    },
+    "Pasillo.obj_salida_biblioteca": {
+      "destino": "Biblioteca",
+      "x": 320,
+      "y": 296
+    },
+    "Cocina.obj_salida_pasillo": {
+      "destino": "Pasillo",
+      "x": 96,
+      "y": 96
+    },
+    "Biblioteca.obj_salida_pasillo": {
+      "destino": "Pasillo",
+      "x": 544,
+      "y": 96
+    },
+    "Biblioteca.obj_salida_despacho": {
+      "destino": "Despacho",
+      "x": 320,
+      "y": 296
+    },
+    "Despacho.obj_salida_biblioteca": {
+      "destino": "Biblioteca",
+      "x": 384,
+      "y": 96
+    }
+  }
+}

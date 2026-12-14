@@ -1,0 +1,22 @@
+{
+  "intro": "Despiertas en una casa que no recuerdas. Muévete con las flechas. Pulsa E junto a lo que veas marcado con [E] para examinarlo y Enter para cerrar este cuadro. ESC guarda la partida y sale. Reúne los cuatro sellos: la puerta de la biblioteca guarda el despacho.",
+  "puerta_pregunta": "La puerta del despacho tiene una cerradura de cuatro cifras. Introduce el código de los cuatro sellos:",
+  "puerta_incorrecta": "El código es incorrecto. La puerta sigue cerrada.",
+  "puerta_correcta": "Un clic seco. La puerta del despacho se abre.",
+  "Salon.LibroA_O": "Un libro abierto sobre la mesa. Entre las páginas, alguien ha escrito a lápiz: «Primer sello: 7».",
+  "Salon.Planta_O": "Una planta que alguien riega a diario. Aquí hay vida reciente.",
+  "Salon.Asiento_O": "El asiento aún conserva la forma de quien se sentó.",
+  "Pasillo.Planta_O": "Bajo la maceta hay un papel doblado: «Segundo sello: 3».",
+  "Pasillo.Estatua": "Una figura encapuchada que lee un libro. Su cara es solo una sombra.",
+  "Cocina.Taburete_O": "Pegada bajo el asiento del taburete, una nota: «Tercer sello: 1».",
+  "Cocina.Isla_O": "La isla de la cocina está limpia. Demasiado limpia.",
+  "Cocina.Fogones_O": "Los fogones están fríos. Hace tiempo que nadie cocina aquí.",
+  "Biblioteca.Estatua": "Has encontrado un tomo antiguo. Sus páginas están escritas en un idioma olvidado, salvo la última: «Cuarto sello: 5. Los cuatro sellos, en orden, abren el despacho».",
+  "Biblioteca.Estanteria": "Cientos de lomos sin título. Ninguno cuenta lo que pasó aquí.",
+  "Biblioteca.LibroA_O": "Los renglones están borrados, como si alguien hubiera frotado la página.",
+  "Biblioteca.LibroPil_O": "Una pila de libros de contabilidad. Todos terminan el mismo día.",
+  "Despacho.LibroA_O": "Sobre el escritorio hay un diario abierto. La última entrada dice: «Si lees esto, has reunido los cuatro sellos y sabes que no estás aquí por casualidad». Fin de la versión 0.1. Gracias por jugar.",
+  "Despacho.LibroPil_O": "Cartas sin enviar, todas dirigidas a ti.",
+  "Despacho.Estatua": "La estatua del despacho mira hacia la puerta, como si esperara a alguien.",
+  "Despacho.Estanteria": "Estas estanterías no tienen polvo. Alguien las usa."
+}

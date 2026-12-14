@@ -1,2 +1,0 @@
-descubierta = false;
-depth = -y;
